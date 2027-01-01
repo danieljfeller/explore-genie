@@ -3,3 +3,9 @@ data/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+.claude/launch.json
+!learning_package/data/
+learning_package/exercises/cohort.csv
+learning_package/solutions/cohort.csv
+learning_package/.venv/
+learning_package.zip

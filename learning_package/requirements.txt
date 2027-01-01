@@ -1,0 +1,10 @@
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+scipy>=1.11
+statsmodels>=0.14
+lifelines>=0.28
+jupyterlab>=4.0
+ipykernel>=6.0
+jupytext>=1.16
+nbconvert>=7.0

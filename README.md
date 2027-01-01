@@ -15,6 +15,7 @@ datasets the deck names. The question list, with groups and endpoints made expli
 | `results/SUMMARY.md` | All findings in one table (`python make_summary.py`). |
 | `download_genie_bpc.py`, `genie_bpc_manifest.csv` | Synapse download of the GENIE BPC cohorts and the GENIE v20 main release. |
 | `cbioportal_api_download.py`, `cbioportal_studies.csv` | REST download of the three studies that exist only on genie.cbioportal.org. |
+| `learning_package/` | Self-contained beginner's course (simulated data, primers, nine exercise notebooks with solutions) that retraces this analysis; see its README. |
 | `data/` | Downloaded data (git-ignored). `data/genie/<cohort>/` for Synapse files, `data/genie_portal/<study>/` for portal studies. Download logs with MD5s sit next to the data. |
 
 | Notebook | Dataset | Questions | Status |

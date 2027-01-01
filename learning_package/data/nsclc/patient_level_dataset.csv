@@ -1,0 +1,1501 @@
+record_id,institution,naaccr_sex_code,birth_year,race_ethnicity,smoking_status,age_last_fu_yrs
+GENIE-DFCI-000001,DFCI,Female,1956,Non-Hispanic White,Former,66.6
+GENIE-MSK-000001,MSK,Male,1960,Non-Hispanic White,Current,63.3
+GENIE-DFCI-000002,DFCI,Female,1942,Non-Hispanic White,Former,76.6
+GENIE-MSK-000002,MSK,Male,1950,Other/Unknown,Former,67.4
+GENIE-MSK-000003,MSK,Female,1951,Non-Hispanic White,Current,64.5
+GENIE-MSK-000004,MSK,Female,1959,Non-Hispanic White,Current,59.8
+GENIE-DFCI-000003,DFCI,Male,1950,Non-Hispanic White,Former,71.3
+GENIE-MSK-000005,MSK,Male,1956,Non-Hispanic White,Current,64.0
+GENIE-MSK-000006,MSK,Female,1954,Non-Hispanic White,Current,64.2
+GENIE-MSK-000007,MSK,Male,1959,Non-Hispanic White,Former,63.6
+GENIE-VICC-000001,VICC,Female,1968,Non-Hispanic White,Never,50.1
+GENIE-DFCI-000004,DFCI,Female,1970,Non-Hispanic White,Former,52.7
+GENIE-UHN-000001,UHN,Female,1952,Non-Hispanic White,Former,70.8
+GENIE-DFCI-000005,DFCI,Female,1944,Non-Hispanic White,Former,73.1
+GENIE-MSK-000008,MSK,Male,1940,Hispanic,Former,80.2
+GENIE-MSK-000009,MSK,Female,1935,Non-Hispanic White,Former,85.4
+GENIE-DFCI-000006,DFCI,Female,1962,Non-Hispanic White,Former,60.7
+GENIE-DFCI-000007,DFCI,Female,1940,Non-Hispanic White,Former,80.4
+GENIE-UHN-000002,UHN,Female,1953,Non-Hispanic White,Never,69.8
+GENIE-VICC-000002,VICC,Male,1943,Non-Hispanic Black,Former,76.3
+GENIE-DFCI-000008,DFCI,Male,1965,Non-Hispanic White,Never,55.2
+GENIE-MSK-000010,MSK,Female,1957,Asian,Former,66.3
+GENIE-UHN-000003,UHN,Male,1963,Non-Hispanic White,Former,60.4
+GENIE-DFCI-000009,DFCI,Male,1944,Non-Hispanic White,Former,72.1
+GENIE-MSK-000011,MSK,Female,1945,Non-Hispanic White,Former,78.1
+GENIE-MSK-000012,MSK,Female,1957,Non-Hispanic White,Never,60.7
+GENIE-DFCI-000010,DFCI,Male,1954,Non-Hispanic White,Current,65.8
+GENIE-UHN-000004,UHN,Female,1959,Non-Hispanic White,Former,64.0
+GENIE-DFCI-000011,DFCI,Female,1948,Non-Hispanic White,Never,69.1
+GENIE-MSK-000013,MSK,Female,1953,Non-Hispanic White,Former,67.0
+GENIE-MSK-000014,MSK,Male,1956,Non-Hispanic White,Former,62.3
+GENIE-DFCI-000012,DFCI,Female,1971,Non-Hispanic Black,Former,48.6
+GENIE-DFCI-000013,DFCI,Male,1951,Non-Hispanic White,Former,71.6
+GENIE-DFCI-000014,DFCI,Female,1956,Non-Hispanic White,Former,63.1
+GENIE-MSK-000015,MSK,Female,1949,Non-Hispanic White,Current,72.2
+GENIE-DFCI-000015,DFCI,Male,1952,Non-Hispanic White,Never,66.8
+GENIE-MSK-000016,MSK,Male,1958,Non-Hispanic White,Former,62.1
+GENIE-MSK-000017,MSK,Female,1956,Non-Hispanic White,Former,59.1
+GENIE-DFCI-000016,DFCI,Female,1954,Non-Hispanic White,Former,69.3
+GENIE-MSK-000018,MSK,Female,1949,Other/Unknown,Never,74.4
+GENIE-VICC-000003,VICC,Female,1951,Non-Hispanic White,Former,69.6
+GENIE-MSK-000019,MSK,Male,1946,Non-Hispanic White,Former,73.2
+GENIE-MSK-000020,MSK,Female,1956,Non-Hispanic White,Former,67.2
+GENIE-DFCI-000017,DFCI,Male,1951,Non-Hispanic White,Current,68.8
+GENIE-MSK-000021,MSK,Male,1963,Non-Hispanic White,Current,57.8
+GENIE-UHN-000005,UHN,Male,1956,Non-Hispanic White,Never,62.4
+GENIE-MSK-000022,MSK,Female,1959,Other/Unknown,Current,64.4
+GENIE-DFCI-000018,DFCI,Female,1967,Hispanic,Never,56.4
+GENIE-DFCI-000019,DFCI,Male,1938,Non-Hispanic White,Former,81.8
+GENIE-VICC-000004,VICC,Male,1954,Non-Hispanic White,Never,63.6
+GENIE-DFCI-000020,DFCI,Male,1959,Non-Hispanic White,Former,63.4
+GENIE-VICC-000005,VICC,Male,1959,Asian,Never,61.1
+GENIE-MSK-000023,MSK,Female,1970,Hispanic,Former,51.9
+GENIE-VICC-000006,VICC,Male,1946,Non-Hispanic White,Former,70.7
+GENIE-MSK-000024,MSK,Male,1956,Hispanic,Former,60.7
+GENIE-MSK-000025,MSK,Female,1963,Non-Hispanic White,Former,58.1
+GENIE-DFCI-000021,DFCI,Female,1962,Non-Hispanic White,Former,60.6
+GENIE-DFCI-000022,DFCI,Male,1960,Asian,Current,59.1
+GENIE-DFCI-000023,DFCI,Female,1943,Hispanic,Former,76.9
+GENIE-MSK-000026,MSK,Male,1938,Non-Hispanic White,Never,76.6
+GENIE-MSK-000027,MSK,Male,1935,Non-Hispanic White,Current,82.4
+GENIE-MSK-000028,MSK,Female,1932,Non-Hispanic White,Former,90.5
+GENIE-MSK-000029,MSK,Female,1950,Non-Hispanic White,Current,73.1
+GENIE-MSK-000030,MSK,Female,1956,Hispanic,Former,67.4
+GENIE-MSK-000031,MSK,Male,1939,Non-Hispanic White,Former,81.1
+GENIE-DFCI-000024,DFCI,Female,1953,Asian,Former,69.5
+GENIE-MSK-000032,MSK,Female,1947,Non-Hispanic White,Former,72.3
+GENIE-DFCI-000025,DFCI,Male,1962,Other/Unknown,Current,56.3
+GENIE-MSK-000033,MSK,Male,1952,Asian,Current,64.6
+GENIE-DFCI-000026,DFCI,Female,1958,Non-Hispanic White,Former,58.4
+GENIE-UHN-000006,UHN,Female,1953,Non-Hispanic White,Never,67.8
+GENIE-MSK-000034,MSK,Male,1960,Hispanic,Never,56.8
+GENIE-MSK-000035,MSK,Male,1933,Non-Hispanic Black,Former,83.2
+GENIE-MSK-000036,MSK,Female,1964,Non-Hispanic White,Former,58.1
+GENIE-VICC-000007,VICC,Female,1936,Non-Hispanic White,Former,80.1
+GENIE-MSK-000037,MSK,Female,1956,Asian,Current,67.1
+GENIE-MSK-000038,MSK,Female,1935,Non-Hispanic White,Never,85.2
+GENIE-UHN-000007,UHN,Female,1959,Non-Hispanic Black,Current,59.1
+GENIE-MSK-000039,MSK,Female,1939,Non-Hispanic White,Former,78.0
+GENIE-MSK-000040,MSK,Male,1953,Non-Hispanic White,Never,64.9
+GENIE-DFCI-000027,DFCI,Female,1936,Asian,Former,80.6
+GENIE-DFCI-000028,DFCI,Male,1953,Non-Hispanic White,Never,69.4
+GENIE-DFCI-000029,DFCI,Male,1938,Non-Hispanic White,Former,77.8
+GENIE-MSK-000041,MSK,Female,1955,Other/Unknown,Former,67.3
+GENIE-DFCI-000030,DFCI,Male,1958,Non-Hispanic White,Former,64.9
+GENIE-MSK-000042,MSK,Male,1971,Non-Hispanic White,Former,49.4
+GENIE-DFCI-000031,DFCI,Female,1957,Non-Hispanic White,Former,66.5
+GENIE-MSK-000043,MSK,Female,1940,Non-Hispanic White,Former,80.2
+GENIE-DFCI-000032,DFCI,Female,1959,Non-Hispanic White,Former,63.0
+GENIE-VICC-000008,VICC,Male,1957,Asian,Former,64.1
+GENIE-DFCI-000033,DFCI,Female,1948,Non-Hispanic White,Never,66.3
+GENIE-DFCI-000034,DFCI,Female,1950,Non-Hispanic White,Former,71.5
+GENIE-MSK-000044,MSK,Female,1953,Other/Unknown,Former,62.4
+GENIE-MSK-000045,MSK,Male,1968,Non-Hispanic White,Former,55.3
+GENIE-VICC-000009,VICC,Female,1955,Non-Hispanic White,Never,60.9
+GENIE-VICC-000010,VICC,Male,1961,Non-Hispanic White,Never,61.5
+GENIE-MSK-000046,MSK,Male,1957,Non-Hispanic White,Current,58.6
+GENIE-DFCI-000035,DFCI,Female,1943,Asian,Never,75.2
+GENIE-DFCI-000036,DFCI,Female,1962,Non-Hispanic White,Former,61.1
+GENIE-VICC-000011,VICC,Male,1939,Non-Hispanic Black,Former,83.1
+GENIE-DFCI-000037,DFCI,Female,1945,Non-Hispanic White,Former,78.4
+GENIE-UHN-000008,UHN,Female,1952,Non-Hispanic Black,Current,66.5
+GENIE-MSK-000047,MSK,Male,1957,Non-Hispanic White,Never,60.3
+GENIE-UHN-000009,UHN,Male,1938,Non-Hispanic White,Never,81.2
+GENIE-DFCI-000038,DFCI,Female,1940,Other/Unknown,Current,78.2
+GENIE-DFCI-000039,DFCI,Female,1934,Non-Hispanic White,Never,84.9
+GENIE-DFCI-000040,DFCI,Male,1934,Non-Hispanic White,Never,85.0
+GENIE-DFCI-000041,DFCI,Male,1942,Non-Hispanic White,Former,80.6
+GENIE-UHN-000010,UHN,Female,1955,Non-Hispanic White,Former,60.4
+GENIE-UHN-000011,UHN,Male,1949,Non-Hispanic White,Former,71.3
+GENIE-MSK-000048,MSK,Male,1968,Non-Hispanic White,Current,55.5
+GENIE-DFCI-000042,DFCI,Male,1942,Non-Hispanic White,Former,81.2
+GENIE-UHN-000012,UHN,Female,1952,Non-Hispanic White,Former,71.2
+GENIE-DFCI-000043,DFCI,Male,1936,Non-Hispanic White,Current,79.5
+GENIE-MSK-000049,MSK,Female,1941,Non-Hispanic White,Current,79.1
+GENIE-MSK-000050,MSK,Female,1949,Non-Hispanic White,Former,66.9
+GENIE-DFCI-000044,DFCI,Female,1966,Non-Hispanic White,Former,53.9
+GENIE-UHN-000013,UHN,Female,1956,Non-Hispanic Black,Former,67.2
+GENIE-DFCI-000045,DFCI,Female,1926,Non-Hispanic White,Never,92.2
+GENIE-DFCI-000046,DFCI,Male,1946,Asian,Current,73.4
+GENIE-MSK-000051,MSK,Female,1930,Asian,Former,86.1
+GENIE-DFCI-000047,DFCI,Male,1951,Non-Hispanic White,Current,69.8
+GENIE-DFCI-000048,DFCI,Female,1974,Non-Hispanic White,Former,49.0
+GENIE-UHN-000014,UHN,Female,1972,Non-Hispanic White,Former,51.1
+GENIE-MSK-000052,MSK,Male,1943,Non-Hispanic White,Former,80.2
+GENIE-VICC-000012,VICC,Female,1969,Non-Hispanic White,Never,49.3
+GENIE-UHN-000015,UHN,Female,1954,Non-Hispanic White,Current,68.9
+GENIE-DFCI-000049,DFCI,Male,1957,Hispanic,Never,66.4
+GENIE-MSK-000053,MSK,Male,1942,Non-Hispanic White,Never,76.2
+GENIE-MSK-000054,MSK,Male,1959,Non-Hispanic White,Never,64.4
+GENIE-DFCI-000050,DFCI,Female,1967,Asian,Former,54.8
+GENIE-DFCI-000051,DFCI,Male,1939,Non-Hispanic White,Never,80.9
+GENIE-MSK-000055,MSK,Female,1967,Non-Hispanic Black,Never,56.5
+GENIE-VICC-000013,VICC,Male,1930,Asian,Former,91.0
+GENIE-VICC-000014,VICC,Female,1957,Non-Hispanic White,Never,65.9
+GENIE-DFCI-000052,DFCI,Male,1962,Other/Unknown,Former,58.9
+GENIE-DFCI-000053,DFCI,Female,1938,Non-Hispanic White,Current,85.4
+GENIE-UHN-000016,UHN,Female,1948,Non-Hispanic White,Former,74.2
+GENIE-MSK-000056,MSK,Female,1951,Non-Hispanic White,Current,69.3
+GENIE-UHN-000017,UHN,Female,1952,Non-Hispanic White,Former,67.0
+GENIE-MSK-000057,MSK,Female,1932,Non-Hispanic White,Former,88.5
+GENIE-VICC-000015,VICC,Female,1975,Non-Hispanic White,Former,47.6
+GENIE-VICC-000016,VICC,Male,1958,Asian,Never,61.8
+GENIE-DFCI-000054,DFCI,Male,1959,Hispanic,Never,63.6
+GENIE-MSK-000058,MSK,Female,1951,Non-Hispanic White,Never,65.4
+GENIE-MSK-000059,MSK,Female,1946,Non-Hispanic White,Former,77.3
+GENIE-DFCI-000055,DFCI,Female,1958,Non-Hispanic White,Former,64.5
+GENIE-MSK-000060,MSK,Female,1942,Other/Unknown,Former,81.4
+GENIE-VICC-000017,VICC,Female,1947,Non-Hispanic White,Former,75.8
+GENIE-UHN-000018,UHN,Female,1960,Non-Hispanic Black,Current,63.4
+GENIE-MSK-000061,MSK,Male,1938,Non-Hispanic Black,Former,78.4
+GENIE-MSK-000062,MSK,Male,1964,Non-Hispanic White,Former,58.8
+GENIE-DFCI-000056,DFCI,Female,1938,Hispanic,Never,81.7
+GENIE-VICC-000018,VICC,Female,1958,Hispanic,Former,59.5
+GENIE-DFCI-000057,DFCI,Female,1950,Asian,Former,72.6
+GENIE-MSK-000063,MSK,Female,1929,Non-Hispanic White,Never,93.0
+GENIE-DFCI-000058,DFCI,Female,1944,Asian,Current,75.7
+GENIE-UHN-000019,UHN,Male,1943,Non-Hispanic White,Former,79.6
+GENIE-UHN-000020,UHN,Female,1949,Non-Hispanic Black,Former,73.3
+GENIE-VICC-000019,VICC,Male,1926,Non-Hispanic White,Former,91.7
+GENIE-MSK-000064,MSK,Male,1951,Non-Hispanic White,Never,69.2
+GENIE-DFCI-000059,DFCI,Male,1962,Hispanic,Former,59.4
+GENIE-MSK-000065,MSK,Male,1957,Non-Hispanic White,Former,65.7
+GENIE-VICC-000020,VICC,Female,1931,Asian,Never,84.3
+GENIE-DFCI-000060,DFCI,Male,1944,Non-Hispanic White,Current,78.9
+GENIE-MSK-000066,MSK,Female,1962,Non-Hispanic White,Former,56.9
+GENIE-MSK-000067,MSK,Female,1953,Non-Hispanic White,Current,63.3
+GENIE-DFCI-000061,DFCI,Female,1960,Non-Hispanic White,Former,63.3
+GENIE-VICC-000021,VICC,Male,1978,Non-Hispanic White,Former,43.5
+GENIE-DFCI-000062,DFCI,Male,1974,Non-Hispanic White,Former,43.5
+GENIE-MSK-000068,MSK,Female,1955,Non-Hispanic White,Former,62.1
+GENIE-DFCI-000063,DFCI,Female,1939,Non-Hispanic White,Former,80.4
+GENIE-VICC-000022,VICC,Female,1949,Non-Hispanic White,Never,67.3
+GENIE-DFCI-000064,DFCI,Male,1953,Non-Hispanic White,Former,65.1
+GENIE-DFCI-000065,DFCI,Male,1952,Non-Hispanic White,Current,70.8
+GENIE-MSK-000069,MSK,Male,1961,Non-Hispanic Black,Former,62.3
+GENIE-UHN-000021,UHN,Male,1938,Non-Hispanic White,Never,81.2
+GENIE-DFCI-000066,DFCI,Female,1954,Non-Hispanic White,Former,66.4
+GENIE-MSK-000070,MSK,Male,1940,Non-Hispanic White,Former,78.3
+GENIE-MSK-000071,MSK,Female,1949,Non-Hispanic White,Never,69.3
+GENIE-DFCI-000067,DFCI,Male,1965,Non-Hispanic White,Never,52.3
+GENIE-VICC-000023,VICC,Male,1950,Non-Hispanic White,Former,66.6
+GENIE-MSK-000072,MSK,Male,1949,Non-Hispanic White,Former,67.8
+GENIE-VICC-000024,VICC,Male,1954,Asian,Former,66.3
+GENIE-MSK-000073,MSK,Female,1945,Non-Hispanic Black,Former,71.7
+GENIE-VICC-000025,VICC,Female,1948,Non-Hispanic White,Former,72.9
+GENIE-DFCI-000068,DFCI,Female,1968,Non-Hispanic White,Never,52.3
+GENIE-MSK-000074,MSK,Male,1946,Asian,Never,72.4
+GENIE-DFCI-000069,DFCI,Female,1947,Hispanic,Never,76.0
+GENIE-MSK-000075,MSK,Male,1942,Non-Hispanic White,Current,79.3
+GENIE-DFCI-000070,DFCI,Female,1957,Non-Hispanic White,Never,65.8
+GENIE-MSK-000076,MSK,Female,1931,Asian,Never,87.3
+GENIE-UHN-000022,UHN,Male,1940,Asian,Never,75.4
+GENIE-UHN-000023,UHN,Female,1956,Non-Hispanic White,Former,62.4
+GENIE-MSK-000077,MSK,Male,1939,Non-Hispanic Black,Former,82.7
+GENIE-MSK-000078,MSK,Female,1937,Non-Hispanic White,Never,81.3
+GENIE-MSK-000079,MSK,Male,1968,Asian,Former,55.3
+GENIE-MSK-000080,MSK,Female,1956,Non-Hispanic White,Never,66.9
+GENIE-DFCI-000071,DFCI,Male,1948,Non-Hispanic White,Former,71.8
+GENIE-MSK-000081,MSK,Male,1950,Non-Hispanic Black,Never,69.5
+GENIE-DFCI-000072,DFCI,Female,1964,Non-Hispanic White,Never,53.0
+GENIE-MSK-000082,MSK,Male,1949,Non-Hispanic White,Never,73.6
+GENIE-VICC-000026,VICC,Female,1962,Asian,Former,60.6
+GENIE-DFCI-000073,DFCI,Female,1936,Non-Hispanic White,Never,84.0
+GENIE-DFCI-000074,DFCI,Female,1958,Non-Hispanic White,Current,62.2
+GENIE-UHN-000024,UHN,Male,1924,Asian,Former,95.1
+GENIE-MSK-000083,MSK,Female,1936,Non-Hispanic White,Former,79.7
+GENIE-DFCI-000075,DFCI,Male,1956,Non-Hispanic White,Never,65.9
+GENIE-DFCI-000076,DFCI,Female,1963,Non-Hispanic White,Former,52.2
+GENIE-MSK-000084,MSK,Female,1945,Non-Hispanic White,Never,77.6
+GENIE-MSK-000085,MSK,Female,1963,Non-Hispanic White,Former,55.9
+GENIE-MSK-000086,MSK,Female,1947,Asian,Former,72.6
+GENIE-VICC-000027,VICC,Male,1954,Non-Hispanic White,Former,69.0
+GENIE-VICC-000028,VICC,Male,1925,Non-Hispanic White,Former,97.7
+GENIE-DFCI-000077,DFCI,Female,1937,Non-Hispanic White,Former,85.9
+GENIE-DFCI-000078,DFCI,Female,1944,Non-Hispanic White,Never,72.7
+GENIE-DFCI-000079,DFCI,Female,1948,Asian,Never,74.4
+GENIE-MSK-000087,MSK,Female,1936,Non-Hispanic White,Former,82.1
+GENIE-MSK-000088,MSK,Male,1938,Non-Hispanic White,Never,80.8
+GENIE-MSK-000089,MSK,Female,1955,Asian,Former,68.2
+GENIE-VICC-000029,VICC,Female,1955,Non-Hispanic White,Current,65.8
+GENIE-MSK-000090,MSK,Male,1941,Non-Hispanic Black,Current,80.2
+GENIE-DFCI-000080,DFCI,Female,1954,Other/Unknown,Former,64.6
+GENIE-MSK-000091,MSK,Female,1950,Non-Hispanic White,Never,70.1
+GENIE-UHN-000025,UHN,Female,1952,Non-Hispanic Black,Former,71.3
+GENIE-MSK-000092,MSK,Male,1945,Non-Hispanic White,Current,78.4
+GENIE-UHN-000026,UHN,Female,1941,Non-Hispanic White,Former,82.2
+GENIE-MSK-000093,MSK,Male,1932,Non-Hispanic Black,Never,87.2
+GENIE-DFCI-000081,DFCI,Female,1948,Non-Hispanic White,Former,73.5
+GENIE-DFCI-000082,DFCI,Female,1951,Non-Hispanic White,Former,65.2
+GENIE-DFCI-000083,DFCI,Female,1958,Non-Hispanic White,Never,64.7
+GENIE-DFCI-000084,DFCI,Male,1937,Non-Hispanic White,Never,79.8
+GENIE-DFCI-000085,DFCI,Female,1955,Non-Hispanic White,Former,68.4
+GENIE-DFCI-000086,DFCI,Female,1938,Non-Hispanic Black,Former,80.6
+GENIE-MSK-000094,MSK,Female,1940,Other/Unknown,Former,80.3
+GENIE-MSK-000095,MSK,Male,1962,Non-Hispanic White,Never,61.0
+GENIE-MSK-000096,MSK,Female,1962,Non-Hispanic White,Never,58.9
+GENIE-MSK-000097,MSK,Female,1957,Non-Hispanic White,Never,58.4
+GENIE-DFCI-000087,DFCI,Male,1955,Non-Hispanic White,Former,67.9
+GENIE-MSK-000098,MSK,Female,1950,Non-Hispanic White,Former,73.0
+GENIE-MSK-000099,MSK,Female,1924,Non-Hispanic White,Former,98.6
+GENIE-DFCI-000088,DFCI,Male,1941,Asian,Never,78.3
+GENIE-UHN-000027,UHN,Male,1969,Non-Hispanic White,Former,47.6
+GENIE-VICC-000030,VICC,Female,1946,Non-Hispanic Black,Current,75.4
+GENIE-UHN-000028,UHN,Male,1961,Non-Hispanic White,Never,61.9
+GENIE-DFCI-000089,DFCI,Male,1943,Non-Hispanic White,Former,75.2
+GENIE-VICC-000031,VICC,Female,1966,Hispanic,Never,57.2
+GENIE-VICC-000032,VICC,Female,1943,Non-Hispanic White,Never,77.2
+GENIE-DFCI-000090,DFCI,Male,1962,Non-Hispanic White,Never,59.7
+GENIE-MSK-000100,MSK,Female,1960,Non-Hispanic White,Current,56.0
+GENIE-MSK-000101,MSK,Female,1962,Non-Hispanic White,Former,55.7
+GENIE-VICC-000033,VICC,Female,1944,Non-Hispanic White,Current,75.1
+GENIE-MSK-000102,MSK,Female,1931,Non-Hispanic White,Former,84.4
+GENIE-DFCI-000091,DFCI,Female,1949,Non-Hispanic White,Former,73.8
+GENIE-VICC-000034,VICC,Female,1949,Non-Hispanic White,Former,74.5
+GENIE-DFCI-000092,DFCI,Female,1953,Non-Hispanic White,Current,63.8
+GENIE-DFCI-000093,DFCI,Male,1959,Non-Hispanic White,Never,57.1
+GENIE-DFCI-000094,DFCI,Male,1964,Non-Hispanic White,Former,59.2
+GENIE-MSK-000103,MSK,Female,1957,Non-Hispanic White,Current,62.8
+GENIE-MSK-000104,MSK,Female,1931,Non-Hispanic White,Former,91.6
+GENIE-UHN-000029,UHN,Male,1960,Non-Hispanic White,Former,62.6
+GENIE-MSK-000105,MSK,Male,1945,Non-Hispanic White,Never,74.7
+GENIE-MSK-000106,MSK,Male,1939,Asian,Former,80.7
+GENIE-VICC-000035,VICC,Male,1953,Asian,Never,70.1
+GENIE-MSK-000107,MSK,Female,1932,Hispanic,Never,90.1
+GENIE-MSK-000108,MSK,Female,1955,Non-Hispanic White,Former,67.4
+GENIE-MSK-000109,MSK,Female,1938,Non-Hispanic White,Former,78.5
+GENIE-MSK-000110,MSK,Male,1937,Non-Hispanic White,Former,80.6
+GENIE-MSK-000111,MSK,Male,1965,Non-Hispanic White,Former,54.8
+GENIE-VICC-000036,VICC,Male,1958,Non-Hispanic White,Former,63.2
+GENIE-VICC-000037,VICC,Male,1962,Non-Hispanic White,Current,61.1
+GENIE-VICC-000038,VICC,Female,1955,Hispanic,Former,64.4
+GENIE-VICC-000039,VICC,Female,1950,Hispanic,Former,72.6
+GENIE-MSK-000112,MSK,Male,1947,Asian,Current,75.1
+GENIE-VICC-000040,VICC,Male,1963,Non-Hispanic White,Current,52.9
+GENIE-MSK-000113,MSK,Female,1946,Non-Hispanic White,Current,68.2
+GENIE-MSK-000114,MSK,Female,1956,Asian,Current,65.5
+GENIE-VICC-000041,VICC,Female,1962,Non-Hispanic White,Former,59.2
+GENIE-DFCI-000095,DFCI,Female,1959,Non-Hispanic White,Former,56.4
+GENIE-DFCI-000096,DFCI,Female,1931,Non-Hispanic White,Former,85.1
+GENIE-MSK-000115,MSK,Female,1963,Non-Hispanic White,Never,56.2
+GENIE-VICC-000042,VICC,Male,1938,Non-Hispanic White,Former,81.3
+GENIE-MSK-000116,MSK,Female,1953,Hispanic,Current,66.8
+GENIE-MSK-000117,MSK,Female,1937,Non-Hispanic White,Current,77.3
+GENIE-DFCI-000097,DFCI,Male,1967,Non-Hispanic White,Never,54.4
+GENIE-DFCI-000098,DFCI,Female,1948,Non-Hispanic White,Former,67.1
+GENIE-DFCI-000099,DFCI,Female,1958,Non-Hispanic White,Never,64.5
+GENIE-MSK-000118,MSK,Male,1957,Other/Unknown,Former,65.9
+GENIE-MSK-000119,MSK,Female,1953,Non-Hispanic White,Never,68.5
+GENIE-UHN-000030,UHN,Female,1958,Asian,Former,65.2
+GENIE-DFCI-000100,DFCI,Female,1946,Non-Hispanic White,Former,75.6
+GENIE-MSK-000120,MSK,Female,1951,Non-Hispanic White,Never,70.4
+GENIE-MSK-000121,MSK,Female,1971,Non-Hispanic White,Former,51.8
+GENIE-MSK-000122,MSK,Female,1940,Non-Hispanic White,Former,80.3
+GENIE-DFCI-000101,DFCI,Female,1959,Asian,Never,57.2
+GENIE-UHN-000031,UHN,Female,1952,Non-Hispanic White,Never,65.8
+GENIE-UHN-000032,UHN,Male,1957,Non-Hispanic White,Former,62.5
+GENIE-VICC-000043,VICC,Female,1960,Asian,Never,63.4
+GENIE-MSK-000123,MSK,Female,1944,Asian,Former,71.8
+GENIE-MSK-000124,MSK,Female,1950,Non-Hispanic White,Former,68.5
+GENIE-MSK-000125,MSK,Male,1948,Non-Hispanic White,Never,74.1
+GENIE-MSK-000126,MSK,Male,1930,Non-Hispanic White,Never,87.1
+GENIE-DFCI-000102,DFCI,Female,1939,Non-Hispanic White,Former,81.9
+GENIE-DFCI-000103,DFCI,Female,1954,Non-Hispanic White,Former,69.2
+GENIE-MSK-000127,MSK,Female,1951,Non-Hispanic White,Current,70.0
+GENIE-MSK-000128,MSK,Male,1958,Non-Hispanic White,Former,65.4
+GENIE-MSK-000129,MSK,Female,1930,Non-Hispanic Black,Former,87.2
+GENIE-MSK-000130,MSK,Male,1959,Non-Hispanic White,Former,64.1
+GENIE-DFCI-000104,DFCI,Male,1945,Non-Hispanic Black,Former,70.9
+GENIE-VICC-000044,VICC,Male,1929,Non-Hispanic White,Former,85.5
+GENIE-DFCI-000105,DFCI,Male,1969,Non-Hispanic White,Former,53.8
+GENIE-DFCI-000106,DFCI,Female,1948,Other/Unknown,Former,75.4
+GENIE-VICC-000045,VICC,Male,1973,Non-Hispanic White,Current,49.9
+GENIE-VICC-000046,VICC,Male,1963,Non-Hispanic White,Never,56.7
+GENIE-MSK-000131,MSK,Male,1956,Non-Hispanic White,Current,67.3
+GENIE-MSK-000132,MSK,Female,1938,Hispanic,Current,84.8
+GENIE-MSK-000133,MSK,Female,1964,Hispanic,Never,54.8
+GENIE-DFCI-000107,DFCI,Female,1954,Non-Hispanic White,Former,62.1
+GENIE-MSK-000134,MSK,Male,1946,Non-Hispanic White,Former,75.6
+GENIE-MSK-000135,MSK,Female,1951,Asian,Former,72.5
+GENIE-DFCI-000108,DFCI,Male,1945,Non-Hispanic Black,Former,69.7
+GENIE-MSK-000136,MSK,Female,1952,Non-Hispanic Black,Former,68.9
+GENIE-DFCI-000109,DFCI,Female,1938,Non-Hispanic White,Former,83.7
+GENIE-DFCI-000110,DFCI,Male,1954,Non-Hispanic White,Never,69.4
+GENIE-MSK-000137,MSK,Female,1953,Non-Hispanic White,Never,69.7
+GENIE-VICC-000047,VICC,Female,1959,Non-Hispanic White,Former,63.7
+GENIE-DFCI-000111,DFCI,Female,1934,Other/Unknown,Never,85.3
+GENIE-MSK-000138,MSK,Female,1941,Non-Hispanic White,Never,82.2
+GENIE-DFCI-000112,DFCI,Female,1976,Non-Hispanic White,Former,45.9
+GENIE-DFCI-000113,DFCI,Female,1953,Non-Hispanic White,Never,64.4
+GENIE-DFCI-000114,DFCI,Male,1970,Other/Unknown,Never,52.6
+GENIE-VICC-000048,VICC,Female,1955,Non-Hispanic White,Never,63.2
+GENIE-MSK-000139,MSK,Female,1958,Non-Hispanic White,Former,59.3
+GENIE-DFCI-000115,DFCI,Female,1950,Hispanic,Former,71.4
+GENIE-DFCI-000116,DFCI,Male,1961,Asian,Current,59.0
+GENIE-MSK-000140,MSK,Female,1951,Hispanic,Former,70.2
+GENIE-VICC-000049,VICC,Male,1970,Non-Hispanic White,Former,51.8
+GENIE-UHN-000033,UHN,Female,1948,Non-Hispanic White,Former,74.7
+GENIE-MSK-000141,MSK,Female,1958,Other/Unknown,Former,65.3
+GENIE-DFCI-000117,DFCI,Male,1961,Non-Hispanic Black,Former,59.9
+GENIE-MSK-000142,MSK,Female,1969,Asian,Former,50.8
+GENIE-VICC-000050,VICC,Male,1933,Non-Hispanic White,Never,89.1
+GENIE-DFCI-000118,DFCI,Female,1955,Non-Hispanic White,Former,64.5
+GENIE-DFCI-000119,DFCI,Male,1955,Non-Hispanic White,Never,68.1
+GENIE-VICC-000051,VICC,Male,1954,Non-Hispanic White,Current,63.8
+GENIE-DFCI-000120,DFCI,Female,1950,Non-Hispanic White,Former,70.6
+GENIE-DFCI-000121,DFCI,Female,1963,Asian,Current,59.5
+GENIE-MSK-000143,MSK,Female,1955,Non-Hispanic White,Former,68.3
+GENIE-UHN-000034,UHN,Male,1954,Hispanic,Never,68.9
+GENIE-DFCI-000122,DFCI,Female,1933,Non-Hispanic White,Never,88.0
+GENIE-MSK-000144,MSK,Female,1960,Non-Hispanic White,Former,62.9
+GENIE-MSK-000145,MSK,Female,1945,Non-Hispanic White,Former,78.2
+GENIE-MSK-000146,MSK,Female,1950,Non-Hispanic White,Former,64.8
+GENIE-DFCI-000123,DFCI,Male,1948,Non-Hispanic White,Never,71.5
+GENIE-DFCI-000124,DFCI,Male,1942,Non-Hispanic White,Former,74.0
+GENIE-MSK-000147,MSK,Female,1947,Non-Hispanic White,Former,75.6
+GENIE-MSK-000148,MSK,Female,1944,Non-Hispanic White,Never,74.4
+GENIE-DFCI-000125,DFCI,Female,1937,Non-Hispanic White,Current,81.9
+GENIE-DFCI-000126,DFCI,Female,1944,Non-Hispanic White,Former,72.4
+GENIE-DFCI-000127,DFCI,Male,1957,Non-Hispanic White,Former,61.7
+GENIE-MSK-000149,MSK,Male,1963,Non-Hispanic White,Former,57.5
+GENIE-MSK-000150,MSK,Male,1967,Non-Hispanic White,Former,53.7
+GENIE-UHN-000035,UHN,Female,1955,Non-Hispanic White,Current,60.4
+GENIE-DFCI-000128,DFCI,Male,1957,Non-Hispanic White,Never,61.7
+GENIE-MSK-000151,MSK,Female,1952,Non-Hispanic White,Current,70.3
+GENIE-DFCI-000129,DFCI,Female,1938,Non-Hispanic White,Former,85.4
+GENIE-MSK-000152,MSK,Male,1944,Non-Hispanic White,Current,71.2
+GENIE-DFCI-000130,DFCI,Female,1953,Non-Hispanic Black,Former,61.2
+GENIE-UHN-000036,UHN,Female,1940,Non-Hispanic White,Former,80.5
+GENIE-DFCI-000131,DFCI,Female,1934,Asian,Never,82.4
+GENIE-MSK-000153,MSK,Female,1963,Non-Hispanic White,Former,60.4
+GENIE-DFCI-000132,DFCI,Female,1941,Non-Hispanic White,Never,81.9
+GENIE-DFCI-000133,DFCI,Female,1964,Non-Hispanic White,Former,54.1
+GENIE-DFCI-000134,DFCI,Female,1936,Non-Hispanic Black,Former,81.9
+GENIE-DFCI-000135,DFCI,Female,1957,Non-Hispanic White,Current,61.7
+GENIE-DFCI-000136,DFCI,Male,1936,Asian,Former,80.8
+GENIE-MSK-000154,MSK,Male,1952,Non-Hispanic White,Former,66.7
+GENIE-DFCI-000137,DFCI,Female,1960,Non-Hispanic White,Never,58.0
+GENIE-VICC-000052,VICC,Female,1948,Non-Hispanic White,Never,72.7
+GENIE-DFCI-000138,DFCI,Female,1956,Non-Hispanic White,Former,60.4
+GENIE-MSK-000155,MSK,Female,1949,Non-Hispanic White,Former,66.5
+GENIE-UHN-000037,UHN,Male,1944,Non-Hispanic White,Never,72.1
+GENIE-UHN-000038,UHN,Female,1953,Non-Hispanic Black,Former,68.3
+GENIE-MSK-000156,MSK,Male,1944,Non-Hispanic White,Former,75.5
+GENIE-DFCI-000139,DFCI,Female,1950,Asian,Former,72.7
+GENIE-MSK-000157,MSK,Male,1963,Non-Hispanic White,Never,51.6
+GENIE-DFCI-000140,DFCI,Female,1960,Non-Hispanic White,Never,56.8
+GENIE-MSK-000158,MSK,Female,1956,Non-Hispanic White,Never,67.2
+GENIE-VICC-000053,VICC,Female,1934,Non-Hispanic White,Never,83.8
+GENIE-DFCI-000141,DFCI,Female,1960,Non-Hispanic White,Current,62.2
+GENIE-VICC-000054,VICC,Female,1981,Non-Hispanic White,Current,42.4
+GENIE-VICC-000055,VICC,Male,1959,Non-Hispanic White,Current,61.6
+GENIE-MSK-000159,MSK,Male,1946,Hispanic,Former,75.7
+GENIE-DFCI-000142,DFCI,Female,1942,Non-Hispanic Black,Never,76.2
+GENIE-VICC-000056,VICC,Female,1933,Non-Hispanic White,Former,90.2
+GENIE-DFCI-000143,DFCI,Female,1974,Non-Hispanic White,Current,46.3
+GENIE-DFCI-000144,DFCI,Female,1943,Non-Hispanic White,Former,79.6
+GENIE-DFCI-000145,DFCI,Male,1931,Non-Hispanic White,Former,87.2
+GENIE-UHN-000039,UHN,Female,1954,Non-Hispanic Black,Former,64.3
+GENIE-VICC-000057,VICC,Female,1946,Non-Hispanic White,Never,77.1
+GENIE-MSK-000160,MSK,Female,1950,Non-Hispanic Black,Never,69.6
+GENIE-MSK-000161,MSK,Male,1947,Other/Unknown,Former,71.6
+GENIE-DFCI-000146,DFCI,Male,1957,Non-Hispanic White,Never,61.3
+GENIE-DFCI-000147,DFCI,Male,1949,Non-Hispanic White,Former,66.4
+GENIE-VICC-000058,VICC,Male,1935,Non-Hispanic White,Former,85.7
+GENIE-MSK-000162,MSK,Male,1940,Non-Hispanic White,Former,82.1
+GENIE-DFCI-000148,DFCI,Female,1955,Non-Hispanic White,Former,62.9
+GENIE-DFCI-000149,DFCI,Male,1965,Non-Hispanic White,Never,55.9
+GENIE-VICC-000059,VICC,Female,1961,Non-Hispanic White,Former,60.9
+GENIE-VICC-000060,VICC,Male,1966,Non-Hispanic White,Former,55.4
+GENIE-MSK-000163,MSK,Male,1933,Non-Hispanic White,Former,85.9
+GENIE-DFCI-000150,DFCI,Male,1953,Non-Hispanic White,Never,68.8
+GENIE-DFCI-000151,DFCI,Male,1954,Other/Unknown,Current,68.9
+GENIE-DFCI-000152,DFCI,Male,1963,Non-Hispanic White,Former,59.9
+GENIE-MSK-000164,MSK,Female,1958,Non-Hispanic White,Never,62.9
+GENIE-DFCI-000153,DFCI,Female,1950,Asian,Never,73.1
+GENIE-MSK-000165,MSK,Female,1950,Non-Hispanic Black,Never,73.3
+GENIE-MSK-000166,MSK,Female,1948,Non-Hispanic White,Former,72.8
+GENIE-UHN-000040,UHN,Male,1957,Non-Hispanic White,Former,60.5
+GENIE-DFCI-000154,DFCI,Male,1949,Non-Hispanic White,Former,73.5
+GENIE-DFCI-000155,DFCI,Female,1972,Non-Hispanic White,Former,47.4
+GENIE-MSK-000167,MSK,Female,1966,Non-Hispanic White,Current,57.1
+GENIE-MSK-000168,MSK,Male,1936,Non-Hispanic White,Never,87.3
+GENIE-MSK-000169,MSK,Female,1944,Non-Hispanic White,Never,76.6
+GENIE-MSK-000170,MSK,Female,1967,Non-Hispanic Black,Former,51.0
+GENIE-VICC-000061,VICC,Female,1961,Non-Hispanic White,Never,61.8
+GENIE-MSK-000171,MSK,Female,1951,Non-Hispanic Black,Former,69.5
+GENIE-DFCI-000156,DFCI,Female,1955,Asian,Never,63.1
+GENIE-DFCI-000157,DFCI,Female,1941,Asian,Never,75.2
+GENIE-DFCI-000158,DFCI,Female,1970,Non-Hispanic White,Current,50.3
+GENIE-DFCI-000159,DFCI,Female,1956,Non-Hispanic White,Former,62.0
+GENIE-DFCI-000160,DFCI,Female,1949,Hispanic,Former,74.4
+GENIE-VICC-000062,VICC,Male,1965,Non-Hispanic White,Current,57.5
+GENIE-MSK-000172,MSK,Female,1960,Non-Hispanic White,Former,63.4
+GENIE-DFCI-000161,DFCI,Female,1937,Asian,Current,84.6
+GENIE-MSK-000173,MSK,Female,1960,Non-Hispanic White,Former,63.0
+GENIE-MSK-000174,MSK,Male,1964,Non-Hispanic White,Former,59.2
+GENIE-VICC-000063,VICC,Female,1949,Non-Hispanic White,Never,74.1
+GENIE-VICC-000064,VICC,Male,1958,Non-Hispanic White,Current,58.2
+GENIE-DFCI-000162,DFCI,Male,1963,Hispanic,Never,60.1
+GENIE-MSK-000175,MSK,Female,1964,Hispanic,Former,59.0
+GENIE-UHN-000041,UHN,Male,1958,Hispanic,Current,65.2
+GENIE-DFCI-000163,DFCI,Female,1971,Hispanic,Current,45.1
+GENIE-DFCI-000164,DFCI,Male,1949,Non-Hispanic White,Former,74.2
+GENIE-MSK-000176,MSK,Female,1964,Non-Hispanic White,Former,58.4
+GENIE-DFCI-000165,DFCI,Male,1955,Asian,Never,65.8
+GENIE-DFCI-000166,DFCI,Female,1950,Non-Hispanic White,Former,66.7
+GENIE-VICC-000065,VICC,Female,1974,Non-Hispanic White,Former,46.6
+GENIE-DFCI-000167,DFCI,Female,1954,Non-Hispanic White,Current,62.0
+GENIE-MSK-000177,MSK,Female,1968,Non-Hispanic White,Current,55.5
+GENIE-UHN-000042,UHN,Female,1952,Non-Hispanic White,Never,68.9
+GENIE-VICC-000066,VICC,Male,1960,Hispanic,Former,63.3
+GENIE-UHN-000043,UHN,Male,1943,Non-Hispanic White,Current,79.8
+GENIE-DFCI-000168,DFCI,Male,1939,Non-Hispanic White,Never,76.1
+GENIE-MSK-000178,MSK,Female,1951,Non-Hispanic Black,Current,71.9
+GENIE-DFCI-000169,DFCI,Female,1937,Other/Unknown,Never,85.5
+GENIE-VICC-000067,VICC,Female,1929,Non-Hispanic White,Never,85.7
+GENIE-MSK-000179,MSK,Female,1953,Non-Hispanic White,Current,70.5
+GENIE-MSK-000180,MSK,Female,1942,Non-Hispanic White,Current,77.2
+GENIE-MSK-000181,MSK,Male,1963,Non-Hispanic White,Former,59.5
+GENIE-DFCI-000170,DFCI,Male,1938,Asian,Former,80.5
+GENIE-MSK-000182,MSK,Female,1949,Non-Hispanic Black,Former,70.8
+GENIE-DFCI-000171,DFCI,Female,1946,Non-Hispanic Black,Former,72.2
+GENIE-DFCI-000172,DFCI,Female,1951,Non-Hispanic White,Former,68.9
+GENIE-DFCI-000173,DFCI,Female,1947,Non-Hispanic White,Current,74.6
+GENIE-DFCI-000174,DFCI,Male,1935,Non-Hispanic White,Current,85.5
+GENIE-DFCI-000175,DFCI,Male,1959,Asian,Never,59.6
+GENIE-MSK-000183,MSK,Female,1949,Non-Hispanic Black,Former,68.6
+GENIE-MSK-000184,MSK,Male,1947,Non-Hispanic White,Former,68.3
+GENIE-DFCI-000176,DFCI,Female,1958,Non-Hispanic White,Former,61.7
+GENIE-UHN-000044,UHN,Female,1952,Non-Hispanic White,Never,71.2
+GENIE-DFCI-000177,DFCI,Male,1933,Non-Hispanic White,Current,88.4
+GENIE-DFCI-000178,DFCI,Female,1944,Non-Hispanic White,Current,70.2
+GENIE-UHN-000045,UHN,Male,1941,Non-Hispanic White,Never,80.4
+GENIE-DFCI-000179,DFCI,Female,1967,Asian,Former,55.8
+GENIE-DFCI-000180,DFCI,Female,1956,Non-Hispanic White,Never,63.8
+GENIE-MSK-000185,MSK,Female,1952,Other/Unknown,Former,71.5
+GENIE-DFCI-000181,DFCI,Female,1953,Non-Hispanic White,Never,70.1
+GENIE-DFCI-000182,DFCI,Female,1949,Non-Hispanic White,Former,67.0
+GENIE-DFCI-000183,DFCI,Female,1942,Non-Hispanic White,Former,81.1
+GENIE-MSK-000186,MSK,Female,1934,Non-Hispanic White,Current,88.5
+GENIE-MSK-000187,MSK,Female,1954,Asian,Current,68.7
+GENIE-VICC-000068,VICC,Male,1956,Non-Hispanic White,Current,67.4
+GENIE-MSK-000188,MSK,Male,1954,Asian,Former,69.2
+GENIE-MSK-000189,MSK,Female,1924,Non-Hispanic White,Former,90.4
+GENIE-UHN-000046,UHN,Female,1971,Asian,Former,45.8
+GENIE-MSK-000190,MSK,Female,1944,Non-Hispanic Black,Current,73.7
+GENIE-MSK-000191,MSK,Female,1933,Non-Hispanic White,Former,87.7
+GENIE-DFCI-000184,DFCI,Female,1964,Asian,Current,59.0
+GENIE-MSK-000192,MSK,Female,1960,Non-Hispanic White,Former,60.0
+GENIE-VICC-000069,VICC,Male,1934,Non-Hispanic White,Current,81.1
+GENIE-MSK-000193,MSK,Male,1951,Non-Hispanic White,Never,71.5
+GENIE-DFCI-000185,DFCI,Female,1951,Non-Hispanic White,Never,68.3
+GENIE-MSK-000194,MSK,Female,1940,Non-Hispanic Black,Former,80.2
+GENIE-DFCI-000186,DFCI,Female,1949,Other/Unknown,Former,73.3
+GENIE-VICC-000070,VICC,Male,1959,Asian,Never,61.1
+GENIE-UHN-000047,UHN,Male,1959,Non-Hispanic White,Former,64.4
+GENIE-DFCI-000187,DFCI,Female,1960,Non-Hispanic White,Never,62.6
+GENIE-VICC-000071,VICC,Male,1938,Non-Hispanic White,Former,81.8
+GENIE-MSK-000195,MSK,Male,1964,Asian,Former,58.2
+GENIE-DFCI-000188,DFCI,Female,1943,Non-Hispanic White,Former,76.1
+GENIE-VICC-000072,VICC,Female,1951,Non-Hispanic White,Never,68.1
+GENIE-MSK-000196,MSK,Male,1948,Non-Hispanic White,Never,72.5
+GENIE-MSK-000197,MSK,Male,1958,Non-Hispanic White,Former,65.4
+GENIE-MSK-000198,MSK,Female,1948,Hispanic,Never,68.4
+GENIE-MSK-000199,MSK,Male,1941,Non-Hispanic White,Current,81.9
+GENIE-UHN-000048,UHN,Female,1944,Non-Hispanic White,Former,71.7
+GENIE-DFCI-000189,DFCI,Male,1959,Non-Hispanic White,Former,58.6
+GENIE-MSK-000200,MSK,Female,1959,Hispanic,Former,62.7
+GENIE-MSK-000201,MSK,Female,1961,Non-Hispanic White,Former,62.4
+GENIE-VICC-000073,VICC,Female,1955,Non-Hispanic White,Former,66.7
+GENIE-DFCI-000190,DFCI,Male,1966,Non-Hispanic White,Never,56.3
+GENIE-MSK-000202,MSK,Female,1968,Non-Hispanic White,Never,48.4
+GENIE-DFCI-000191,DFCI,Female,1959,Non-Hispanic White,Never,59.5
+GENIE-DFCI-000192,DFCI,Female,1961,Non-Hispanic White,Never,60.0
+GENIE-UHN-000049,UHN,Female,1956,Non-Hispanic White,Never,62.9
+GENIE-DFCI-000193,DFCI,Male,1948,Other/Unknown,Former,69.0
+GENIE-MSK-000203,MSK,Male,1955,Non-Hispanic White,Former,61.2
+GENIE-MSK-000204,MSK,Female,1952,Non-Hispanic White,Never,68.9
+GENIE-DFCI-000194,DFCI,Female,1957,Non-Hispanic White,Former,58.3
+GENIE-MSK-000205,MSK,Female,1976,Non-Hispanic White,Never,47.3
+GENIE-DFCI-000195,DFCI,Male,1949,Non-Hispanic White,Former,67.2
+GENIE-MSK-000206,MSK,Male,1939,Non-Hispanic White,Former,77.9
+GENIE-DFCI-000196,DFCI,Female,1982,Hispanic,Never,41.4
+GENIE-DFCI-000197,DFCI,Female,1955,Non-Hispanic White,Never,68.0
+GENIE-MSK-000207,MSK,Male,1955,Non-Hispanic Black,Never,64.6
+GENIE-DFCI-000198,DFCI,Female,1936,Non-Hispanic White,Never,82.2
+GENIE-DFCI-000199,DFCI,Female,1956,Non-Hispanic Black,Current,66.9
+GENIE-UHN-000050,UHN,Female,1957,Non-Hispanic White,Former,66.3
+GENIE-DFCI-000200,DFCI,Female,1956,Non-Hispanic White,Current,65.5
+GENIE-MSK-000208,MSK,Female,1951,Non-Hispanic White,Never,72.1
+GENIE-DFCI-000201,DFCI,Male,1959,Asian,Former,62.3
+GENIE-DFCI-000202,DFCI,Female,1963,Non-Hispanic White,Former,59.6
+GENIE-MSK-000209,MSK,Male,1946,Hispanic,Former,72.2
+GENIE-VICC-000074,VICC,Female,1957,Non-Hispanic Black,Former,59.1
+GENIE-VICC-000075,VICC,Male,1935,Non-Hispanic Black,Former,81.8
+GENIE-MSK-000210,MSK,Male,1957,Asian,Former,63.8
+GENIE-DFCI-000203,DFCI,Female,1942,Non-Hispanic White,Former,73.7
+GENIE-DFCI-000204,DFCI,Female,1948,Asian,Former,69.9
+GENIE-MSK-000211,MSK,Female,1951,Non-Hispanic White,Former,72.2
+GENIE-MSK-000212,MSK,Male,1947,Non-Hispanic White,Never,72.0
+GENIE-MSK-000213,MSK,Female,1964,Non-Hispanic White,Current,58.7
+GENIE-DFCI-000205,DFCI,Female,1952,Non-Hispanic White,Former,71.2
+GENIE-MSK-000214,MSK,Female,1949,Non-Hispanic White,Never,70.7
+GENIE-DFCI-000206,DFCI,Female,1958,Non-Hispanic White,Former,62.4
+GENIE-MSK-000215,MSK,Female,1943,Non-Hispanic White,Former,79.9
+GENIE-MSK-000216,MSK,Female,1966,Non-Hispanic White,Former,57.1
+GENIE-MSK-000217,MSK,Female,1934,Non-Hispanic Black,Former,89.4
+GENIE-MSK-000218,MSK,Male,1962,Non-Hispanic White,Never,59.4
+GENIE-MSK-000219,MSK,Female,1968,Non-Hispanic White,Former,54.7
+GENIE-MSK-000220,MSK,Male,1947,Non-Hispanic White,Never,75.8
+GENIE-MSK-000221,MSK,Male,1958,Other/Unknown,Current,65.3
+GENIE-MSK-000222,MSK,Female,1945,Hispanic,Current,74.3
+GENIE-MSK-000223,MSK,Male,1938,Asian,Current,78.5
+GENIE-DFCI-000207,DFCI,Female,1949,Non-Hispanic White,Never,71.6
+GENIE-VICC-000076,VICC,Female,1948,Non-Hispanic White,Current,71.3
+GENIE-DFCI-000208,DFCI,Female,1958,Non-Hispanic White,Former,64.4
+GENIE-MSK-000224,MSK,Male,1949,Non-Hispanic White,Former,69.2
+GENIE-VICC-000077,VICC,Female,1940,Non-Hispanic White,Never,83.3
+GENIE-UHN-000051,UHN,Female,1949,Asian,Never,72.4
+GENIE-UHN-000052,UHN,Male,1949,Asian,Current,74.2
+GENIE-DFCI-000209,DFCI,Male,1951,Non-Hispanic White,Current,72.3
+GENIE-UHN-000053,UHN,Female,1951,Non-Hispanic Black,Current,63.9
+GENIE-DFCI-000210,DFCI,Male,1958,Non-Hispanic White,Current,64.7
+GENIE-MSK-000225,MSK,Female,1940,Non-Hispanic Black,Former,76.8
+GENIE-MSK-000226,MSK,Female,1945,Non-Hispanic White,Former,69.4
+GENIE-DFCI-000211,DFCI,Female,1940,Non-Hispanic White,Former,79.5
+GENIE-MSK-000227,MSK,Female,1963,Non-Hispanic White,Never,53.7
+GENIE-MSK-000228,MSK,Male,1948,Non-Hispanic White,Never,68.1
+GENIE-UHN-000054,UHN,Male,1944,Other/Unknown,Current,71.7
+GENIE-DFCI-000212,DFCI,Female,1956,Asian,Never,61.8
+GENIE-MSK-000229,MSK,Male,1941,Non-Hispanic White,Never,81.6
+GENIE-DFCI-000213,DFCI,Female,1924,Asian,Never,93.5
+GENIE-MSK-000230,MSK,Male,1964,Non-Hispanic White,Former,55.4
+GENIE-MSK-000231,MSK,Female,1962,Other/Unknown,Current,58.0
+GENIE-MSK-000232,MSK,Female,1937,Hispanic,Former,83.5
+GENIE-DFCI-000214,DFCI,Female,1944,Non-Hispanic White,Current,79.4
+GENIE-MSK-000233,MSK,Female,1966,Non-Hispanic White,Former,56.5
+GENIE-MSK-000234,MSK,Female,1963,Other/Unknown,Current,58.3
+GENIE-MSK-000235,MSK,Male,1945,Non-Hispanic White,Former,75.0
+GENIE-DFCI-000215,DFCI,Female,1965,Non-Hispanic White,Never,58.0
+GENIE-DFCI-000216,DFCI,Male,1952,Non-Hispanic White,Current,70.7
+GENIE-MSK-000236,MSK,Male,1939,Hispanic,Never,78.5
+GENIE-MSK-000237,MSK,Male,1938,Non-Hispanic White,Current,84.7
+GENIE-MSK-000238,MSK,Male,1959,Non-Hispanic White,Never,64.5
+GENIE-MSK-000239,MSK,Female,1946,Asian,Current,70.6
+GENIE-MSK-000240,MSK,Female,1957,Non-Hispanic White,Former,65.8
+GENIE-MSK-000241,MSK,Female,1937,Non-Hispanic Black,Never,79.3
+GENIE-MSK-000242,MSK,Male,1946,Non-Hispanic White,Never,73.3
+GENIE-VICC-000078,VICC,Male,1948,Non-Hispanic White,Former,73.5
+GENIE-UHN-000055,UHN,Male,1941,Non-Hispanic White,Current,77.2
+GENIE-VICC-000079,VICC,Female,1947,Non-Hispanic White,Former,73.1
+GENIE-MSK-000243,MSK,Female,1932,Asian,Never,83.9
+GENIE-MSK-000244,MSK,Female,1962,Non-Hispanic White,Never,56.7
+GENIE-MSK-000245,MSK,Male,1960,Hispanic,Former,63.2
+GENIE-VICC-000080,VICC,Female,1951,Non-Hispanic White,Current,67.6
+GENIE-MSK-000246,MSK,Male,1949,Non-Hispanic White,Former,73.9
+GENIE-DFCI-000217,DFCI,Male,1958,Non-Hispanic White,Former,57.0
+GENIE-DFCI-000218,DFCI,Female,1962,Non-Hispanic White,Never,60.9
+GENIE-VICC-000081,VICC,Female,1949,Non-Hispanic White,Never,74.3
+GENIE-MSK-000247,MSK,Female,1953,Non-Hispanic White,Current,66.2
+GENIE-VICC-000082,VICC,Male,1943,Non-Hispanic White,Current,78.3
+GENIE-MSK-000248,MSK,Male,1960,Non-Hispanic White,Never,58.3
+GENIE-DFCI-000219,DFCI,Female,1942,Non-Hispanic White,Former,72.7
+GENIE-UHN-000056,UHN,Female,1940,Non-Hispanic White,Current,75.2
+GENIE-DFCI-000220,DFCI,Female,1958,Non-Hispanic White,Never,63.8
+GENIE-UHN-000057,UHN,Male,1954,Non-Hispanic White,Current,65.9
+GENIE-DFCI-000221,DFCI,Male,1958,Non-Hispanic White,Never,64.1
+GENIE-MSK-000249,MSK,Female,1962,Non-Hispanic White,Current,61.0
+GENIE-VICC-000083,VICC,Male,1968,Non-Hispanic White,Former,50.3
+GENIE-DFCI-000222,DFCI,Female,1961,Non-Hispanic Black,Never,59.4
+GENIE-UHN-000058,UHN,Male,1946,Non-Hispanic White,Current,71.4
+GENIE-MSK-000250,MSK,Male,1945,Non-Hispanic White,Never,70.8
+GENIE-DFCI-000223,DFCI,Female,1960,Non-Hispanic Black,Never,57.9
+GENIE-MSK-000251,MSK,Female,1961,Asian,Current,59.5
+GENIE-MSK-000252,MSK,Female,1951,Non-Hispanic Black,Former,71.9
+GENIE-MSK-000253,MSK,Female,1941,Non-Hispanic White,Former,81.0
+GENIE-MSK-000254,MSK,Male,1952,Non-Hispanic White,Never,66.7
+GENIE-VICC-000084,VICC,Male,1954,Non-Hispanic White,Never,66.5
+GENIE-DFCI-000224,DFCI,Male,1951,Non-Hispanic White,Former,71.7
+GENIE-MSK-000255,MSK,Female,1960,Non-Hispanic Black,Current,62.7
+GENIE-UHN-000059,UHN,Male,1964,Non-Hispanic White,Never,57.7
+GENIE-DFCI-000225,DFCI,Male,1966,Non-Hispanic Black,Former,53.5
+GENIE-MSK-000256,MSK,Male,1938,Non-Hispanic White,Never,77.8
+GENIE-MSK-000257,MSK,Female,1954,Asian,Never,66.2
+GENIE-MSK-000258,MSK,Female,1957,Non-Hispanic White,Former,62.4
+GENIE-MSK-000259,MSK,Male,1942,Non-Hispanic White,Former,75.7
+GENIE-UHN-000060,UHN,Female,1969,Other/Unknown,Former,48.8
+GENIE-MSK-000260,MSK,Female,1965,Non-Hispanic Black,Current,52.1
+GENIE-UHN-000061,UHN,Male,1948,Non-Hispanic White,Former,67.8
+GENIE-MSK-000261,MSK,Female,1966,Asian,Former,56.5
+GENIE-MSK-000262,MSK,Female,1963,Other/Unknown,Current,55.1
+GENIE-DFCI-000226,DFCI,Male,1946,Hispanic,Current,73.5
+GENIE-DFCI-000227,DFCI,Female,1957,Non-Hispanic White,Former,64.6
+GENIE-UHN-000062,UHN,Male,1961,Asian,Never,57.2
+GENIE-UHN-000063,UHN,Female,1949,Non-Hispanic White,Former,66.3
+GENIE-DFCI-000228,DFCI,Female,1941,Non-Hispanic White,Former,80.5
+GENIE-UHN-000064,UHN,Male,1943,Asian,Never,74.8
+GENIE-UHN-000065,UHN,Female,1938,Non-Hispanic White,Former,84.0
+GENIE-UHN-000066,UHN,Male,1954,Non-Hispanic Black,Never,69.1
+GENIE-MSK-000263,MSK,Male,1952,Non-Hispanic White,Never,70.8
+GENIE-MSK-000264,MSK,Female,1950,Non-Hispanic White,Current,68.3
+GENIE-DFCI-000229,DFCI,Female,1952,Non-Hispanic White,Never,63.5
+GENIE-DFCI-000230,DFCI,Female,1941,Non-Hispanic White,Former,74.4
+GENIE-DFCI-000231,DFCI,Male,1941,Non-Hispanic White,Never,81.6
+GENIE-DFCI-000232,DFCI,Male,1946,Non-Hispanic White,Former,75.9
+GENIE-VICC-000085,VICC,Female,1940,Non-Hispanic White,Never,78.0
+GENIE-MSK-000265,MSK,Female,1955,Non-Hispanic White,Current,65.0
+GENIE-VICC-000086,VICC,Female,1936,Non-Hispanic White,Never,86.8
+GENIE-MSK-000266,MSK,Female,1954,Non-Hispanic White,Current,67.2
+GENIE-MSK-000267,MSK,Female,1946,Non-Hispanic White,Never,73.6
+GENIE-VICC-000087,VICC,Male,1958,Non-Hispanic White,Former,63.2
+GENIE-VICC-000088,VICC,Female,1947,Non-Hispanic White,Former,69.3
+GENIE-MSK-000268,MSK,Female,1962,Non-Hispanic Black,Never,59.6
+GENIE-UHN-000067,UHN,Male,1944,Non-Hispanic White,Former,75.0
+GENIE-DFCI-000233,DFCI,Female,1942,Non-Hispanic White,Never,77.4
+GENIE-MSK-000269,MSK,Male,1962,Non-Hispanic White,Former,58.1
+GENIE-DFCI-000234,DFCI,Male,1958,Non-Hispanic White,Never,56.5
+GENIE-VICC-000089,VICC,Male,1945,Non-Hispanic White,Never,77.5
+GENIE-MSK-000270,MSK,Female,1949,Non-Hispanic White,Current,66.2
+GENIE-VICC-000090,VICC,Female,1950,Non-Hispanic Black,Former,68.1
+GENIE-MSK-000271,MSK,Male,1949,Non-Hispanic White,Former,73.9
+GENIE-MSK-000272,MSK,Male,1983,Non-Hispanic White,Current,40.2
+GENIE-MSK-000273,MSK,Male,1957,Non-Hispanic White,Former,62.3
+GENIE-VICC-000091,VICC,Female,1948,Non-Hispanic White,Never,68.5
+GENIE-UHN-000068,UHN,Female,1954,Non-Hispanic White,Never,68.7
+GENIE-UHN-000069,UHN,Female,1939,Non-Hispanic White,Current,84.4
+GENIE-VICC-000092,VICC,Male,1958,Non-Hispanic White,Former,64.1
+GENIE-MSK-000274,MSK,Female,1946,Non-Hispanic White,Never,75.0
+GENIE-VICC-000093,VICC,Female,1966,Non-Hispanic White,Former,53.6
+GENIE-UHN-000070,UHN,Female,1940,Non-Hispanic White,Current,83.1
+GENIE-VICC-000094,VICC,Male,1948,Non-Hispanic White,Current,72.2
+GENIE-MSK-000275,MSK,Male,1945,Asian,Current,73.2
+GENIE-DFCI-000235,DFCI,Female,1950,Non-Hispanic White,Never,71.5
+GENIE-MSK-000276,MSK,Female,1951,Non-Hispanic White,Never,63.9
+GENIE-VICC-000095,VICC,Female,1937,Other/Unknown,Former,86.1
+GENIE-DFCI-000236,DFCI,Female,1954,Non-Hispanic White,Former,67.1
+GENIE-MSK-000277,MSK,Female,1952,Non-Hispanic White,Current,71.0
+GENIE-MSK-000278,MSK,Female,1951,Non-Hispanic White,Former,68.4
+GENIE-VICC-000096,VICC,Female,1957,Non-Hispanic White,Former,65.3
+GENIE-MSK-000279,MSK,Female,1932,Non-Hispanic White,Former,86.8
+GENIE-UHN-000071,UHN,Female,1967,Non-Hispanic White,Former,56.4
+GENIE-DFCI-000237,DFCI,Male,1948,Non-Hispanic White,Former,75.3
+GENIE-DFCI-000238,DFCI,Male,1962,Non-Hispanic White,Former,61.4
+GENIE-DFCI-000239,DFCI,Female,1936,Non-Hispanic White,Former,87.4
+GENIE-UHN-000072,UHN,Female,1958,Non-Hispanic White,Never,64.7
+GENIE-DFCI-000240,DFCI,Female,1951,Hispanic,Never,70.4
+GENIE-DFCI-000241,DFCI,Female,1956,Other/Unknown,Former,65.4
+GENIE-VICC-000097,VICC,Male,1956,Non-Hispanic White,Former,62.7
+GENIE-MSK-000280,MSK,Female,1964,Non-Hispanic White,Never,57.3
+GENIE-MSK-000281,MSK,Male,1944,Non-Hispanic White,Never,78.9
+GENIE-UHN-000073,UHN,Female,1951,Non-Hispanic Black,Former,70.2
+GENIE-DFCI-000242,DFCI,Female,1950,Non-Hispanic Black,Former,70.8
+GENIE-VICC-000098,VICC,Male,1933,Non-Hispanic White,Current,89.8
+GENIE-DFCI-000243,DFCI,Male,1931,Non-Hispanic White,Former,89.2
+GENIE-MSK-000282,MSK,Male,1952,Non-Hispanic Black,Never,70.7
+GENIE-MSK-000283,MSK,Male,1960,Asian,Former,63.1
+GENIE-MSK-000284,MSK,Female,1944,Non-Hispanic White,Former,75.5
+GENIE-DFCI-000244,DFCI,Female,1959,Non-Hispanic White,Former,62.6
+GENIE-MSK-000285,MSK,Male,1955,Non-Hispanic White,Former,65.0
+GENIE-MSK-000286,MSK,Female,1946,Non-Hispanic Black,Current,74.5
+GENIE-MSK-000287,MSK,Female,1944,Non-Hispanic White,Former,71.9
+GENIE-DFCI-000245,DFCI,Male,1950,Non-Hispanic White,Current,72.9
+GENIE-VICC-000099,VICC,Female,1939,Non-Hispanic Black,Former,82.9
+GENIE-VICC-000100,VICC,Female,1958,Asian,Never,59.8
+GENIE-DFCI-000246,DFCI,Female,1956,Non-Hispanic White,Current,65.6
+GENIE-MSK-000288,MSK,Female,1963,Non-Hispanic White,Never,54.7
+GENIE-MSK-000289,MSK,Male,1939,Non-Hispanic White,Former,75.9
+GENIE-UHN-000074,UHN,Male,1964,Non-Hispanic White,Current,59.1
+GENIE-DFCI-000247,DFCI,Male,1949,Asian,Never,70.2
+GENIE-MSK-000290,MSK,Female,1958,Non-Hispanic White,Never,63.4
+GENIE-DFCI-000248,DFCI,Male,1948,Non-Hispanic White,Former,74.9
+GENIE-DFCI-000249,DFCI,Female,1929,Non-Hispanic White,Former,93.0
+GENIE-DFCI-000250,DFCI,Female,1940,Non-Hispanic White,Current,74.2
+GENIE-MSK-000291,MSK,Female,1947,Non-Hispanic White,Former,72.8
+GENIE-DFCI-000251,DFCI,Female,1961,Asian,Current,56.0
+GENIE-MSK-000292,MSK,Male,1962,Asian,Current,58.8
+GENIE-DFCI-000252,DFCI,Female,1942,Non-Hispanic White,Former,73.7
+GENIE-VICC-000101,VICC,Female,1957,Hispanic,Former,62.3
+GENIE-MSK-000293,MSK,Male,1951,Non-Hispanic White,Current,68.2
+GENIE-DFCI-000253,DFCI,Male,1958,Non-Hispanic White,Current,62.4
+GENIE-DFCI-000254,DFCI,Male,1966,Non-Hispanic White,Never,55.5
+GENIE-DFCI-000255,DFCI,Male,1968,Non-Hispanic White,Former,54.9
+GENIE-MSK-000294,MSK,Female,1963,Non-Hispanic White,Former,54.6
+GENIE-MSK-000295,MSK,Male,1951,Non-Hispanic White,Current,66.2
+GENIE-MSK-000296,MSK,Female,1950,Non-Hispanic White,Never,73.0
+GENIE-UHN-000075,UHN,Female,1949,Non-Hispanic White,Former,71.2
+GENIE-DFCI-000256,DFCI,Female,1958,Non-Hispanic White,Never,64.8
+GENIE-DFCI-000257,DFCI,Female,1950,Non-Hispanic White,Former,66.8
+GENIE-MSK-000297,MSK,Female,1943,Non-Hispanic White,Current,80.3
+GENIE-MSK-000298,MSK,Female,1975,Non-Hispanic White,Never,48.2
+GENIE-UHN-000076,UHN,Male,1955,Non-Hispanic White,Former,68.2
+GENIE-VICC-000102,VICC,Male,1945,Non-Hispanic White,Current,71.6
+GENIE-MSK-000299,MSK,Female,1936,Non-Hispanic White,Former,80.3
+GENIE-VICC-000103,VICC,Female,1963,Non-Hispanic White,Never,54.2
+GENIE-MSK-000300,MSK,Male,1949,Hispanic,Current,73.8
+GENIE-MSK-000301,MSK,Male,1965,Asian,Never,58.1
+GENIE-UHN-000077,UHN,Female,1931,Non-Hispanic Black,Never,92.1
+GENIE-DFCI-000258,DFCI,Male,1968,Non-Hispanic White,Never,55.4
+GENIE-MSK-000302,MSK,Female,1946,Non-Hispanic White,Current,71.8
+GENIE-MSK-000303,MSK,Female,1963,Non-Hispanic White,Former,60.0
+GENIE-MSK-000304,MSK,Female,1947,Non-Hispanic Black,Never,70.9
+GENIE-MSK-000305,MSK,Female,1958,Non-Hispanic Black,Former,60.7
+GENIE-DFCI-000259,DFCI,Female,1944,Non-Hispanic White,Former,76.8
+GENIE-MSK-000306,MSK,Male,1951,Non-Hispanic White,Former,68.5
+GENIE-VICC-000104,VICC,Male,1953,Hispanic,Former,69.8
+GENIE-VICC-000105,VICC,Female,1960,Non-Hispanic White,Never,56.5
+GENIE-MSK-000307,MSK,Male,1951,Asian,Never,72.3
+GENIE-MSK-000308,MSK,Male,1972,Asian,Current,48.4
+GENIE-MSK-000309,MSK,Female,1941,Non-Hispanic White,Former,82.4
+GENIE-MSK-000310,MSK,Female,1946,Non-Hispanic White,Former,77.1
+GENIE-DFCI-000260,DFCI,Female,1962,Non-Hispanic White,Former,56.8
+GENIE-UHN-000078,UHN,Female,1952,Non-Hispanic White,Current,69.1
+GENIE-MSK-000311,MSK,Female,1952,Non-Hispanic White,Never,65.9
+GENIE-MSK-000312,MSK,Female,1955,Non-Hispanic White,Never,60.9
+GENIE-VICC-000106,VICC,Male,1960,Non-Hispanic White,Former,61.9
+GENIE-DFCI-000261,DFCI,Female,1957,Asian,Current,64.8
+GENIE-MSK-000313,MSK,Female,1929,Non-Hispanic White,Former,94.3
+GENIE-DFCI-000262,DFCI,Male,1948,Non-Hispanic White,Former,75.2
+GENIE-MSK-000314,MSK,Female,1956,Asian,Former,62.2
+GENIE-MSK-000315,MSK,Female,1955,Non-Hispanic White,Current,65.4
+GENIE-VICC-000107,VICC,Female,1955,Non-Hispanic White,Current,62.5
+GENIE-DFCI-000263,DFCI,Female,1962,Non-Hispanic Black,Former,61.1
+GENIE-UHN-000079,UHN,Female,1936,Non-Hispanic White,Former,87.1
+GENIE-MSK-000316,MSK,Male,1945,Non-Hispanic White,Former,73.1
+GENIE-UHN-000080,UHN,Female,1952,Non-Hispanic White,Former,71.4
+GENIE-UHN-000081,UHN,Male,1928,Non-Hispanic White,Former,95.3
+GENIE-MSK-000317,MSK,Male,1926,Other/Unknown,Never,94.8
+GENIE-DFCI-000264,DFCI,Female,1941,Non-Hispanic White,Never,81.8
+GENIE-UHN-000082,UHN,Male,1947,Non-Hispanic White,Former,75.7
+GENIE-MSK-000318,MSK,Male,1967,Hispanic,Former,54.4
+GENIE-MSK-000319,MSK,Male,1946,Non-Hispanic Black,Former,73.2
+GENIE-MSK-000320,MSK,Female,1963,Non-Hispanic White,Never,56.8
+GENIE-DFCI-000265,DFCI,Female,1954,Non-Hispanic White,Never,69.1
+GENIE-VICC-000108,VICC,Female,1970,Non-Hispanic White,Former,51.9
+GENIE-DFCI-000266,DFCI,Male,1953,Hispanic,Former,69.9
+GENIE-VICC-000109,VICC,Male,1956,Hispanic,Former,67.0
+GENIE-VICC-000110,VICC,Male,1958,Non-Hispanic White,Former,62.3
+GENIE-DFCI-000267,DFCI,Male,1960,Non-Hispanic White,Former,57.7
+GENIE-VICC-000111,VICC,Female,1950,Non-Hispanic White,Current,73.3
+GENIE-DFCI-000268,DFCI,Female,1942,Non-Hispanic White,Former,80.6
+GENIE-MSK-000321,MSK,Male,1942,Non-Hispanic White,Current,80.5
+GENIE-UHN-000083,UHN,Female,1955,Non-Hispanic White,Never,66.8
+GENIE-MSK-000322,MSK,Female,1956,Non-Hispanic White,Current,59.0
+GENIE-MSK-000323,MSK,Male,1959,Non-Hispanic White,Never,64.0
+GENIE-DFCI-000269,DFCI,Female,1943,Non-Hispanic White,Former,79.8
+GENIE-DFCI-000270,DFCI,Female,1948,Non-Hispanic White,Former,68.2
+GENIE-MSK-000324,MSK,Male,1944,Non-Hispanic White,Former,76.5
+GENIE-VICC-000112,VICC,Male,1963,Non-Hispanic White,Former,59.4
+GENIE-MSK-000325,MSK,Female,1964,Non-Hispanic White,Never,53.6
+GENIE-DFCI-000271,DFCI,Male,1949,Non-Hispanic Black,Current,74.2
+GENIE-DFCI-000272,DFCI,Female,1955,Non-Hispanic White,Former,68.4
+GENIE-DFCI-000273,DFCI,Male,1953,Other/Unknown,Current,67.9
+GENIE-MSK-000326,MSK,Female,1967,Non-Hispanic White,Current,51.4
+GENIE-MSK-000327,MSK,Male,1947,Asian,Former,71.2
+GENIE-MSK-000328,MSK,Male,1963,Non-Hispanic White,Never,55.9
+GENIE-MSK-000329,MSK,Male,1955,Non-Hispanic White,Former,68.4
+GENIE-MSK-000330,MSK,Female,1944,Asian,Current,75.8
+GENIE-DFCI-000274,DFCI,Male,1980,Non-Hispanic White,Never,43.0
+GENIE-MSK-000331,MSK,Male,1959,Non-Hispanic Black,Former,64.2
+GENIE-MSK-000332,MSK,Male,1946,Non-Hispanic White,Former,75.2
+GENIE-MSK-000333,MSK,Male,1951,Asian,Former,72.1
+GENIE-MSK-000334,MSK,Male,1961,Non-Hispanic White,Former,59.0
+GENIE-DFCI-000275,DFCI,Female,1971,Non-Hispanic White,Never,47.4
+GENIE-MSK-000335,MSK,Male,1977,Non-Hispanic White,Former,46.3
+GENIE-VICC-000113,VICC,Female,1952,Non-Hispanic Black,Current,63.0
+GENIE-MSK-000336,MSK,Male,1944,Non-Hispanic White,Never,75.2
+GENIE-DFCI-000276,DFCI,Female,1955,Non-Hispanic White,Former,68.4
+GENIE-UHN-000084,UHN,Female,1948,Non-Hispanic White,Former,75.3
+GENIE-VICC-000114,VICC,Female,1933,Non-Hispanic White,Never,89.6
+GENIE-DFCI-000277,DFCI,Female,1969,Hispanic,Current,54.3
+GENIE-VICC-000115,VICC,Female,1956,Asian,Current,67.2
+GENIE-VICC-000116,VICC,Female,1951,Non-Hispanic White,Former,68.2
+GENIE-MSK-000337,MSK,Female,1951,Hispanic,Never,70.6
+GENIE-MSK-000338,MSK,Female,1944,Asian,Never,77.2
+GENIE-MSK-000339,MSK,Female,1945,Asian,Current,73.4
+GENIE-MSK-000340,MSK,Female,1955,Non-Hispanic White,Never,68.2
+GENIE-MSK-000341,MSK,Female,1944,Non-Hispanic White,Former,76.0
+GENIE-MSK-000342,MSK,Female,1938,Non-Hispanic White,Never,79.7
+GENIE-MSK-000343,MSK,Male,1929,Asian,Former,89.8
+GENIE-DFCI-000278,DFCI,Female,1958,Non-Hispanic White,Never,65.1
+GENIE-DFCI-000279,DFCI,Female,1959,Non-Hispanic White,Former,59.8
+GENIE-MSK-000344,MSK,Male,1966,Non-Hispanic Black,Former,57.4
+GENIE-DFCI-000280,DFCI,Male,1946,Non-Hispanic White,Former,76.4
+GENIE-DFCI-000281,DFCI,Female,1962,Non-Hispanic White,Former,56.4
+GENIE-DFCI-000282,DFCI,Female,1960,Other/Unknown,Former,60.8
+GENIE-MSK-000345,MSK,Male,1938,Non-Hispanic White,Never,85.5
+GENIE-DFCI-000283,DFCI,Female,1953,Non-Hispanic Black,Former,67.1
+GENIE-MSK-000346,MSK,Male,1956,Asian,Former,65.1
+GENIE-MSK-000347,MSK,Female,1946,Non-Hispanic White,Former,76.8
+GENIE-UHN-000085,UHN,Female,1936,Non-Hispanic White,Never,87.0
+GENIE-MSK-000348,MSK,Male,1937,Asian,Never,77.4
+GENIE-MSK-000349,MSK,Female,1950,Non-Hispanic White,Never,68.3
+GENIE-MSK-000350,MSK,Male,1954,Non-Hispanic White,Former,64.0
+GENIE-MSK-000351,MSK,Female,1938,Non-Hispanic White,Never,79.5
+GENIE-MSK-000352,MSK,Female,1948,Non-Hispanic White,Never,70.2
+GENIE-DFCI-000284,DFCI,Female,1938,Other/Unknown,Former,84.5
+GENIE-MSK-000353,MSK,Male,1945,Other/Unknown,Never,78.3
+GENIE-UHN-000086,UHN,Male,1947,Non-Hispanic Black,Former,75.8
+GENIE-DFCI-000285,DFCI,Female,1950,Non-Hispanic White,Former,72.2
+GENIE-MSK-000354,MSK,Male,1950,Non-Hispanic White,Never,69.6
+GENIE-DFCI-000286,DFCI,Male,1944,Asian,Former,72.3
+GENIE-DFCI-000287,DFCI,Female,1954,Hispanic,Current,61.7
+GENIE-DFCI-000288,DFCI,Female,1976,Non-Hispanic White,Current,39.5
+GENIE-UHN-000087,UHN,Male,1955,Non-Hispanic White,Current,66.8
+GENIE-DFCI-000289,DFCI,Female,1956,Non-Hispanic White,Current,64.9
+GENIE-MSK-000355,MSK,Male,1952,Non-Hispanic White,Former,70.9
+GENIE-DFCI-000290,DFCI,Male,1965,Non-Hispanic White,Current,57.9
+GENIE-DFCI-000291,DFCI,Female,1959,Non-Hispanic White,Current,59.4
+GENIE-MSK-000356,MSK,Male,1948,Non-Hispanic White,Never,75.3
+GENIE-DFCI-000292,DFCI,Female,1953,Asian,Never,69.5
+GENIE-MSK-000357,MSK,Male,1940,Other/Unknown,Former,83.0
+GENIE-DFCI-000293,DFCI,Female,1958,Non-Hispanic White,Former,64.7
+GENIE-MSK-000358,MSK,Female,1958,Non-Hispanic White,Never,65.4
+GENIE-DFCI-000294,DFCI,Male,1963,Non-Hispanic White,Former,56.0
+GENIE-VICC-000117,VICC,Female,1950,Non-Hispanic White,Former,65.2
+GENIE-MSK-000359,MSK,Female,1936,Non-Hispanic White,Current,78.4
+GENIE-DFCI-000295,DFCI,Female,1942,Non-Hispanic White,Current,75.0
+GENIE-MSK-000360,MSK,Female,1951,Non-Hispanic White,Current,64.1
+GENIE-MSK-000361,MSK,Female,1943,Non-Hispanic White,Former,73.2
+GENIE-VICC-000118,VICC,Female,1935,Non-Hispanic White,Never,87.6
+GENIE-MSK-000362,MSK,Female,1930,Non-Hispanic Black,Never,87.0
+GENIE-DFCI-000296,DFCI,Female,1958,Non-Hispanic White,Current,61.3
+GENIE-DFCI-000297,DFCI,Male,1952,Non-Hispanic White,Never,65.5
+GENIE-MSK-000363,MSK,Male,1963,Non-Hispanic White,Current,57.9
+GENIE-MSK-000364,MSK,Male,1951,Asian,Former,70.8
+GENIE-DFCI-000298,DFCI,Male,1950,Non-Hispanic White,Former,69.6
+GENIE-UHN-000088,UHN,Male,1942,Non-Hispanic White,Former,76.9
+GENIE-MSK-000365,MSK,Male,1944,Non-Hispanic White,Former,79.3
+GENIE-UHN-000089,UHN,Female,1964,Non-Hispanic White,Never,58.1
+GENIE-MSK-000366,MSK,Male,1945,Non-Hispanic White,Current,73.2
+GENIE-MSK-000367,MSK,Male,1951,Non-Hispanic White,Never,63.5
+GENIE-MSK-000368,MSK,Female,1952,Other/Unknown,Former,70.7
+GENIE-UHN-000090,UHN,Male,1944,Non-Hispanic White,Former,79.1
+GENIE-MSK-000369,MSK,Female,1970,Non-Hispanic White,Current,48.1
+GENIE-DFCI-000299,DFCI,Male,1936,Asian,Current,81.7
+GENIE-DFCI-000300,DFCI,Female,1944,Non-Hispanic White,Current,78.4
+GENIE-MSK-000370,MSK,Male,1946,Non-Hispanic White,Former,69.1
+GENIE-UHN-000091,UHN,Male,1952,Asian,Former,68.7
+GENIE-VICC-000119,VICC,Female,1968,Non-Hispanic White,Current,55.5
+GENIE-DFCI-000301,DFCI,Male,1951,Other/Unknown,Current,68.3
+GENIE-DFCI-000302,DFCI,Female,1946,Non-Hispanic White,Former,71.3
+GENIE-MSK-000371,MSK,Female,1946,Non-Hispanic White,Never,75.3
+GENIE-MSK-000372,MSK,Male,1954,Non-Hispanic White,Never,68.3
+GENIE-MSK-000373,MSK,Female,1954,Non-Hispanic White,Never,63.7
+GENIE-DFCI-000303,DFCI,Female,1930,Non-Hispanic White,Never,84.3
+GENIE-VICC-000120,VICC,Male,1951,Asian,Former,70.8
+GENIE-MSK-000374,MSK,Male,1943,Non-Hispanic White,Former,79.0
+GENIE-VICC-000121,VICC,Male,1952,Asian,Current,64.1
+GENIE-VICC-000122,VICC,Male,1940,Asian,Former,77.3
+GENIE-DFCI-000304,DFCI,Female,1954,Non-Hispanic White,Never,63.8
+GENIE-UHN-000092,UHN,Female,1973,Asian,Former,48.6
+GENIE-UHN-000093,UHN,Male,1957,Non-Hispanic Black,Never,57.5
+GENIE-UHN-000094,UHN,Female,1945,Non-Hispanic White,Former,77.1
+GENIE-MSK-000375,MSK,Male,1935,Non-Hispanic White,Former,82.1
+GENIE-MSK-000376,MSK,Female,1954,Asian,Never,65.2
+GENIE-MSK-000377,MSK,Female,1948,Non-Hispanic Black,Former,74.4
+GENIE-DFCI-000305,DFCI,Male,1961,Non-Hispanic White,Never,62.2
+GENIE-DFCI-000306,DFCI,Male,1955,Non-Hispanic White,Former,68.2
+GENIE-MSK-000378,MSK,Female,1951,Non-Hispanic White,Current,69.2
+GENIE-DFCI-000307,DFCI,Female,1931,Asian,Never,83.2
+GENIE-MSK-000379,MSK,Female,1940,Asian,Former,75.5
+GENIE-DFCI-000308,DFCI,Female,1952,Non-Hispanic White,Current,64.2
+GENIE-MSK-000380,MSK,Female,1951,Non-Hispanic White,Former,72.2
+GENIE-MSK-000381,MSK,Female,1933,Non-Hispanic Black,Never,83.3
+GENIE-DFCI-000309,DFCI,Female,1947,Non-Hispanic White,Former,69.8
+GENIE-MSK-000382,MSK,Female,1956,Non-Hispanic White,Never,67.3
+GENIE-MSK-000383,MSK,Male,1961,Non-Hispanic White,Former,62.3
+GENIE-DFCI-000310,DFCI,Female,1942,Other/Unknown,Former,76.9
+GENIE-VICC-000123,VICC,Male,1948,Non-Hispanic White,Former,70.1
+GENIE-VICC-000124,VICC,Female,1940,Asian,Current,83.1
+GENIE-DFCI-000311,DFCI,Female,1960,Non-Hispanic White,Former,57.9
+GENIE-MSK-000384,MSK,Female,1967,Asian,Former,54.3
+GENIE-MSK-000385,MSK,Female,1958,Non-Hispanic White,Former,64.5
+GENIE-MSK-000386,MSK,Male,1921,Non-Hispanic White,Current,94.3
+GENIE-DFCI-000312,DFCI,Female,1938,Non-Hispanic White,Former,81.6
+GENIE-MSK-000387,MSK,Female,1961,Non-Hispanic White,Never,57.3
+GENIE-DFCI-000313,DFCI,Female,1935,Asian,Former,84.4
+GENIE-MSK-000388,MSK,Male,1942,Asian,Current,75.2
+GENIE-UHN-000095,UHN,Female,1934,Non-Hispanic White,Never,82.9
+GENIE-MSK-000389,MSK,Female,1958,Non-Hispanic White,Current,65.2
+GENIE-UHN-000096,UHN,Male,1958,Non-Hispanic White,Never,65.0
+GENIE-MSK-000390,MSK,Female,1963,Non-Hispanic White,Never,57.4
+GENIE-DFCI-000314,DFCI,Male,1956,Non-Hispanic Black,Former,67.3
+GENIE-DFCI-000315,DFCI,Female,1948,Non-Hispanic White,Never,74.2
+GENIE-MSK-000391,MSK,Male,1949,Hispanic,Current,73.9
+GENIE-MSK-000392,MSK,Female,1986,Non-Hispanic White,Current,37.3
+GENIE-MSK-000393,MSK,Male,1932,Hispanic,Never,82.6
+GENIE-DFCI-000316,DFCI,Female,1955,Non-Hispanic White,Former,66.8
+GENIE-VICC-000125,VICC,Male,1942,Non-Hispanic White,Current,75.9
+GENIE-DFCI-000317,DFCI,Male,1944,Non-Hispanic White,Never,78.3
+GENIE-UHN-000097,UHN,Female,1948,Non-Hispanic White,Current,66.6
+GENIE-UHN-000098,UHN,Female,1952,Non-Hispanic White,Current,68.1
+GENIE-UHN-000099,UHN,Female,1950,Non-Hispanic Black,Former,67.7
+GENIE-DFCI-000318,DFCI,Male,1953,Other/Unknown,Former,68.8
+GENIE-DFCI-000319,DFCI,Female,1976,Non-Hispanic White,Never,43.2
+GENIE-MSK-000394,MSK,Female,1941,Asian,Former,76.2
+GENIE-DFCI-000320,DFCI,Male,1947,Asian,Never,67.1
+GENIE-MSK-000395,MSK,Male,1931,Non-Hispanic Black,Never,88.3
+GENIE-VICC-000126,VICC,Female,1937,Non-Hispanic White,Never,80.3
+GENIE-MSK-000396,MSK,Female,1958,Non-Hispanic White,Never,64.3
+GENIE-MSK-000397,MSK,Male,1935,Non-Hispanic White,Former,88.4
+GENIE-UHN-000100,UHN,Male,1948,Non-Hispanic White,Never,67.2
+GENIE-DFCI-000321,DFCI,Male,1966,Non-Hispanic White,Former,50.4
+GENIE-DFCI-000322,DFCI,Female,1960,Asian,Never,63.5
+GENIE-MSK-000398,MSK,Male,1959,Non-Hispanic White,Never,61.3
+GENIE-DFCI-000323,DFCI,Male,1951,Non-Hispanic White,Current,69.2
+GENIE-MSK-000399,MSK,Male,1965,Non-Hispanic White,Former,51.0
+GENIE-VICC-000127,VICC,Male,1949,Non-Hispanic White,Never,73.8
+GENIE-MSK-000400,MSK,Male,1930,Asian,Former,92.8
+GENIE-VICC-000128,VICC,Male,1956,Asian,Former,58.4
+GENIE-DFCI-000324,DFCI,Male,1949,Non-Hispanic White,Never,74.5
+GENIE-MSK-000401,MSK,Female,1924,Non-Hispanic White,Former,94.1
+GENIE-MSK-000402,MSK,Female,1966,Non-Hispanic White,Current,52.8
+GENIE-MSK-000403,MSK,Female,1947,Asian,Former,76.3
+GENIE-DFCI-000325,DFCI,Male,1962,Non-Hispanic White,Former,60.9
+GENIE-MSK-000404,MSK,Female,1968,Asian,Never,55.5
+GENIE-VICC-000129,VICC,Male,1930,Other/Unknown,Never,89.7
+GENIE-DFCI-000326,DFCI,Male,1958,Asian,Never,59.9
+GENIE-MSK-000405,MSK,Male,1951,Non-Hispanic White,Former,67.0
+GENIE-MSK-000406,MSK,Female,1946,Non-Hispanic White,Never,68.3
+GENIE-UHN-000101,UHN,Male,1965,Non-Hispanic White,Former,57.4
+GENIE-DFCI-000327,DFCI,Female,1964,Non-Hispanic White,Former,59.2
+GENIE-DFCI-000328,DFCI,Female,1952,Non-Hispanic White,Never,67.9
+GENIE-MSK-000407,MSK,Female,1934,Non-Hispanic White,Former,80.6
+GENIE-MSK-000408,MSK,Female,1951,Asian,Former,64.5
+GENIE-UHN-000102,UHN,Female,1961,Non-Hispanic White,Never,60.3
+GENIE-UHN-000103,UHN,Male,1953,Asian,Former,68.7
+GENIE-DFCI-000329,DFCI,Male,1966,Non-Hispanic White,Never,57.3
+GENIE-MSK-000409,MSK,Female,1956,Non-Hispanic White,Former,59.4
+GENIE-MSK-000410,MSK,Female,1953,Non-Hispanic White,Current,70.3
+GENIE-DFCI-000330,DFCI,Female,1955,Non-Hispanic White,Former,68.1
+GENIE-MSK-000411,MSK,Female,1962,Non-Hispanic White,Never,53.9
+GENIE-DFCI-000331,DFCI,Female,1965,Asian,Former,57.8
+GENIE-MSK-000412,MSK,Female,1963,Non-Hispanic White,Former,55.1
+GENIE-DFCI-000332,DFCI,Male,1955,Non-Hispanic White,Former,68.2
+GENIE-MSK-000413,MSK,Female,1937,Non-Hispanic White,Former,79.0
+GENIE-VICC-000130,VICC,Female,1940,Non-Hispanic White,Current,79.6
+GENIE-DFCI-000333,DFCI,Female,1953,Non-Hispanic White,Current,68.4
+GENIE-VICC-000131,VICC,Female,1953,Non-Hispanic Black,Never,70.2
+GENIE-DFCI-000334,DFCI,Male,1940,Other/Unknown,Former,79.3
+GENIE-MSK-000414,MSK,Female,1960,Non-Hispanic White,Former,59.7
+GENIE-DFCI-000335,DFCI,Male,1954,Non-Hispanic White,Never,64.4
+GENIE-MSK-000415,MSK,Male,1957,Non-Hispanic White,Former,58.6
+GENIE-DFCI-000336,DFCI,Male,1959,Non-Hispanic White,Never,64.2
+GENIE-VICC-000132,VICC,Male,1959,Non-Hispanic White,Former,63.0
+GENIE-DFCI-000337,DFCI,Female,1958,Asian,Former,61.3
+GENIE-MSK-000416,MSK,Female,1970,Hispanic,Never,51.8
+GENIE-MSK-000417,MSK,Male,1942,Non-Hispanic White,Former,81.2
+GENIE-DFCI-000338,DFCI,Female,1953,Non-Hispanic White,Current,64.6
+GENIE-DFCI-000339,DFCI,Male,1961,Non-Hispanic White,Former,62.2
+GENIE-MSK-000418,MSK,Female,1954,Other/Unknown,Former,61.2
+GENIE-MSK-000419,MSK,Male,1954,Non-Hispanic White,Current,69.3
+GENIE-MSK-000420,MSK,Male,1938,Non-Hispanic White,Former,76.3
+GENIE-DFCI-000340,DFCI,Male,1944,Non-Hispanic White,Former,79.1
+GENIE-MSK-000421,MSK,Female,1955,Non-Hispanic White,Former,63.8
+GENIE-DFCI-000341,DFCI,Female,1955,Non-Hispanic White,Never,66.4
+GENIE-MSK-000422,MSK,Male,1944,Non-Hispanic White,Never,78.8
+GENIE-UHN-000104,UHN,Female,1951,Non-Hispanic White,Current,64.7
+GENIE-DFCI-000342,DFCI,Female,1960,Non-Hispanic Black,Never,57.0
+GENIE-VICC-000133,VICC,Male,1954,Non-Hispanic White,Former,67.2
+GENIE-MSK-000423,MSK,Male,1960,Non-Hispanic White,Never,63.5
+GENIE-MSK-000424,MSK,Male,1958,Non-Hispanic White,Current,65.2
+GENIE-MSK-000425,MSK,Female,1944,Non-Hispanic White,Current,75.9
+GENIE-DFCI-000343,DFCI,Male,1959,Non-Hispanic White,Former,60.9
+GENIE-MSK-000426,MSK,Male,1954,Non-Hispanic White,Never,68.4
+GENIE-DFCI-000344,DFCI,Male,1945,Non-Hispanic White,Current,74.5
+GENIE-VICC-000134,VICC,Female,1932,Non-Hispanic White,Current,84.4
+GENIE-DFCI-000345,DFCI,Female,1951,Non-Hispanic White,Never,72.1
+GENIE-MSK-000427,MSK,Male,1940,Non-Hispanic White,Never,83.4
+GENIE-DFCI-000346,DFCI,Male,1945,Non-Hispanic White,Former,76.9
+GENIE-VICC-000135,VICC,Female,1948,Non-Hispanic White,Current,73.3
+GENIE-MSK-000428,MSK,Female,1961,Non-Hispanic White,Never,59.9
+GENIE-VICC-000136,VICC,Male,1958,Non-Hispanic White,Never,58.7
+GENIE-DFCI-000347,DFCI,Male,1958,Non-Hispanic White,Current,61.3
+GENIE-DFCI-000348,DFCI,Male,1939,Non-Hispanic White,Current,82.2
+GENIE-MSK-000429,MSK,Male,1943,Hispanic,Current,74.7
+GENIE-MSK-000430,MSK,Female,1942,Asian,Never,80.1
+GENIE-VICC-000137,VICC,Female,1950,Non-Hispanic White,Former,66.9
+GENIE-MSK-000431,MSK,Female,1933,Non-Hispanic White,Never,85.7
+GENIE-DFCI-000349,DFCI,Male,1945,Other/Unknown,Never,77.9
+GENIE-MSK-000432,MSK,Female,1953,Asian,Former,70.1
+GENIE-DFCI-000350,DFCI,Male,1967,Non-Hispanic White,Never,55.9
+GENIE-MSK-000433,MSK,Female,1958,Non-Hispanic White,Current,61.8
+GENIE-MSK-000434,MSK,Male,1936,Asian,Never,86.6
+GENIE-DFCI-000351,DFCI,Female,1943,Non-Hispanic White,Never,74.1
+GENIE-UHN-000105,UHN,Male,1980,Non-Hispanic White,Former,43.3
+GENIE-MSK-000435,MSK,Female,1929,Asian,Never,88.0
+GENIE-DFCI-000352,DFCI,Male,1947,Non-Hispanic White,Current,75.9
+GENIE-MSK-000436,MSK,Female,1949,Non-Hispanic Black,Former,71.0
+GENIE-MSK-000437,MSK,Male,1949,Non-Hispanic Black,Former,69.2
+GENIE-DFCI-000353,DFCI,Male,1932,Non-Hispanic White,Never,90.5
+GENIE-VICC-000138,VICC,Female,1953,Non-Hispanic White,Current,69.9
+GENIE-VICC-000139,VICC,Male,1949,Non-Hispanic White,Former,69.4
+GENIE-MSK-000438,MSK,Male,1942,Non-Hispanic White,Former,78.3
+GENIE-MSK-000439,MSK,Male,1955,Non-Hispanic Black,Former,61.3
+GENIE-MSK-000440,MSK,Female,1950,Non-Hispanic White,Former,68.8
+GENIE-MSK-000441,MSK,Male,1925,Non-Hispanic White,Never,91.3
+GENIE-MSK-000442,MSK,Female,1943,Non-Hispanic White,Former,80.4
+GENIE-DFCI-000354,DFCI,Male,1943,Non-Hispanic White,Never,80.2
+GENIE-VICC-000140,VICC,Female,1946,Non-Hispanic White,Current,76.9
+GENIE-MSK-000443,MSK,Male,1962,Non-Hispanic White,Current,61.4
+GENIE-VICC-000141,VICC,Female,1957,Non-Hispanic White,Former,66.4
+GENIE-MSK-000444,MSK,Male,1945,Asian,Former,73.7
+GENIE-DFCI-000355,DFCI,Male,1968,Non-Hispanic Black,Never,55.2
+GENIE-MSK-000445,MSK,Female,1943,Non-Hispanic Black,Former,80.3
+GENIE-MSK-000446,MSK,Female,1961,Non-Hispanic White,Current,60.2
+GENIE-UHN-000106,UHN,Female,1973,Non-Hispanic White,Former,50.4
+GENIE-MSK-000447,MSK,Male,1957,Non-Hispanic White,Former,62.3
+GENIE-DFCI-000356,DFCI,Male,1959,Asian,Former,64.4
+GENIE-MSK-000448,MSK,Female,1933,Non-Hispanic White,Never,83.3
+GENIE-UHN-000107,UHN,Male,1958,Non-Hispanic White,Current,64.0
+GENIE-MSK-000449,MSK,Male,1958,Non-Hispanic Black,Never,65.5
+GENIE-VICC-000142,VICC,Female,1941,Non-Hispanic Black,Current,82.4
+GENIE-MSK-000450,MSK,Female,1972,Hispanic,Former,51.1
+GENIE-MSK-000451,MSK,Female,1950,Non-Hispanic White,Former,72.9
+GENIE-MSK-000452,MSK,Male,1950,Non-Hispanic White,Former,73.0
+GENIE-MSK-000453,MSK,Male,1971,Asian,Never,44.9
+GENIE-MSK-000454,MSK,Female,1937,Non-Hispanic White,Never,85.1
+GENIE-DFCI-000357,DFCI,Male,1963,Non-Hispanic White,Former,59.6
+GENIE-MSK-000455,MSK,Female,1962,Asian,Current,57.7
+GENIE-DFCI-000358,DFCI,Male,1933,Non-Hispanic White,Former,85.3
+GENIE-MSK-000456,MSK,Male,1975,Non-Hispanic White,Current,47.9
+GENIE-DFCI-000359,DFCI,Female,1936,Non-Hispanic White,Former,86.7
+GENIE-MSK-000457,MSK,Male,1949,Non-Hispanic White,Never,68.8
+GENIE-VICC-000143,VICC,Male,1953,Non-Hispanic White,Former,68.8
+GENIE-MSK-000458,MSK,Male,1972,Hispanic,Current,43.3
+GENIE-MSK-000459,MSK,Female,1960,Hispanic,Current,63.3
+GENIE-DFCI-000360,DFCI,Female,1951,Non-Hispanic White,Never,72.1
+GENIE-DFCI-000361,DFCI,Female,1940,Non-Hispanic White,Never,82.6
+GENIE-DFCI-000362,DFCI,Female,1959,Non-Hispanic White,Never,62.0
+GENIE-DFCI-000363,DFCI,Female,1957,Non-Hispanic White,Former,65.8
+GENIE-DFCI-000364,DFCI,Female,1945,Non-Hispanic White,Never,75.6
+GENIE-UHN-000108,UHN,Male,1944,Non-Hispanic White,Never,71.6
+GENIE-MSK-000460,MSK,Female,1956,Non-Hispanic White,Former,65.6
+GENIE-VICC-000144,VICC,Male,1961,Asian,Never,62.5
+GENIE-MSK-000461,MSK,Female,1949,Non-Hispanic White,Former,69.3
+GENIE-MSK-000462,MSK,Male,1956,Non-Hispanic White,Former,58.4
+GENIE-MSK-000463,MSK,Female,1959,Hispanic,Never,64.2
+GENIE-VICC-000145,VICC,Male,1947,Asian,Former,75.6
+GENIE-MSK-000464,MSK,Male,1958,Non-Hispanic White,Former,58.1
+GENIE-MSK-000465,MSK,Female,1956,Non-Hispanic White,Never,65.8
+GENIE-MSK-000466,MSK,Female,1939,Non-Hispanic White,Never,84.3
+GENIE-DFCI-000365,DFCI,Male,1957,Non-Hispanic White,Never,60.0
+GENIE-DFCI-000366,DFCI,Female,1950,Non-Hispanic White,Current,72.6
+GENIE-VICC-000146,VICC,Male,1942,Non-Hispanic Black,Current,75.6
+GENIE-DFCI-000367,DFCI,Male,1946,Non-Hispanic White,Former,77.4
+GENIE-MSK-000467,MSK,Female,1950,Non-Hispanic White,Never,69.5
+GENIE-MSK-000468,MSK,Male,1958,Non-Hispanic Black,Never,59.2
+GENIE-MSK-000469,MSK,Female,1952,Non-Hispanic White,Former,70.9
+GENIE-VICC-000147,VICC,Female,1938,Non-Hispanic White,Never,78.9
+GENIE-DFCI-000368,DFCI,Female,1965,Non-Hispanic White,Former,58.2
+GENIE-DFCI-000369,DFCI,Male,1944,Non-Hispanic White,Former,72.5
+GENIE-MSK-000470,MSK,Male,1940,Asian,Never,76.8
+GENIE-MSK-000471,MSK,Female,1972,Non-Hispanic White,Never,50.8
+GENIE-UHN-000109,UHN,Male,1965,Non-Hispanic White,Former,58.1
+GENIE-DFCI-000370,DFCI,Male,1947,Non-Hispanic White,Former,76.1
+GENIE-UHN-000110,UHN,Male,1956,Non-Hispanic White,Current,59.7
+GENIE-MSK-000472,MSK,Female,1942,Other/Unknown,Former,78.1
+GENIE-UHN-000111,UHN,Female,1978,Non-Hispanic White,Former,45.3
+GENIE-VICC-000148,VICC,Female,1956,Non-Hispanic White,Former,66.1
+GENIE-MSK-000473,MSK,Male,1942,Non-Hispanic White,Former,78.1
+GENIE-DFCI-000371,DFCI,Male,1937,Non-Hispanic White,Former,79.3
+GENIE-MSK-000474,MSK,Female,1949,Non-Hispanic White,Current,71.3
+GENIE-DFCI-000372,DFCI,Male,1943,Non-Hispanic White,Former,76.4
+GENIE-MSK-000475,MSK,Female,1956,Non-Hispanic White,Never,59.3
+GENIE-MSK-000476,MSK,Female,1948,Asian,Current,67.6
+GENIE-VICC-000149,VICC,Male,1931,Non-Hispanic White,Never,85.5
+GENIE-DFCI-000373,DFCI,Male,1954,Non-Hispanic White,Never,60.8
+GENIE-DFCI-000374,DFCI,Male,1952,Non-Hispanic White,Former,70.6
+GENIE-MSK-000477,MSK,Male,1965,Non-Hispanic White,Former,57.7
+GENIE-VICC-000150,VICC,Male,1972,Non-Hispanic White,Former,49.7
+GENIE-DFCI-000375,DFCI,Female,1946,Non-Hispanic White,Former,76.5
+GENIE-DFCI-000376,DFCI,Female,1960,Non-Hispanic White,Former,62.9
+GENIE-DFCI-000377,DFCI,Male,1960,Asian,Current,58.2
+GENIE-DFCI-000378,DFCI,Female,1956,Non-Hispanic White,Former,62.8
+GENIE-MSK-000478,MSK,Female,1948,Non-Hispanic White,Former,69.6
+GENIE-DFCI-000379,DFCI,Female,1962,Non-Hispanic White,Former,59.9
+GENIE-MSK-000479,MSK,Female,1951,Non-Hispanic White,Former,69.5
+GENIE-DFCI-000380,DFCI,Female,1944,Non-Hispanic White,Former,77.3
+GENIE-UHN-000112,UHN,Male,1951,Hispanic,Never,68.1
+GENIE-MSK-000480,MSK,Male,1932,Non-Hispanic White,Former,87.4
+GENIE-VICC-000151,VICC,Female,1966,Non-Hispanic White,Current,51.9
+GENIE-MSK-000481,MSK,Female,1944,Non-Hispanic White,Former,77.2
+GENIE-MSK-000482,MSK,Male,1952,Non-Hispanic White,Never,71.2
+GENIE-VICC-000152,VICC,Female,1974,Non-Hispanic White,Never,47.5
+GENIE-MSK-000483,MSK,Male,1950,Non-Hispanic White,Never,65.4
+GENIE-MSK-000484,MSK,Male,1945,Hispanic,Former,69.2
+GENIE-UHN-000113,UHN,Female,1954,Non-Hispanic White,Never,69.1
+GENIE-MSK-000485,MSK,Male,1946,Non-Hispanic White,Current,77.3
+GENIE-VICC-000153,VICC,Female,1952,Non-Hispanic White,Former,66.4
+GENIE-MSK-000486,MSK,Female,1955,Non-Hispanic White,Former,66.1
+GENIE-DFCI-000381,DFCI,Male,1952,Non-Hispanic White,Former,71.3
+GENIE-DFCI-000382,DFCI,Male,1943,Non-Hispanic White,Current,80.2
+GENIE-MSK-000487,MSK,Male,1948,Non-Hispanic White,Former,69.4
+GENIE-MSK-000488,MSK,Female,1950,Non-Hispanic White,Never,72.9
+GENIE-MSK-000489,MSK,Female,1958,Non-Hispanic Black,Never,58.9
+GENIE-UHN-000114,UHN,Male,1930,Hispanic,Former,93.4
+GENIE-DFCI-000383,DFCI,Male,1957,Asian,Former,58.2
+GENIE-VICC-000154,VICC,Male,1945,Non-Hispanic White,Former,75.4
+GENIE-MSK-000490,MSK,Female,1947,Non-Hispanic White,Former,71.5
+GENIE-MSK-000491,MSK,Female,1944,Non-Hispanic White,Former,78.7
+GENIE-DFCI-000384,DFCI,Female,1941,Non-Hispanic White,Never,74.1
+GENIE-MSK-000492,MSK,Female,1952,Non-Hispanic White,Never,70.7
+GENIE-MSK-000493,MSK,Male,1937,Non-Hispanic White,Never,83.7
+GENIE-MSK-000494,MSK,Female,1954,Asian,Current,66.2
+GENIE-VICC-000155,VICC,Male,1966,Non-Hispanic White,Former,55.8
+GENIE-MSK-000495,MSK,Male,1962,Non-Hispanic Black,Current,53.2
+GENIE-DFCI-000385,DFCI,Female,1950,Other/Unknown,Former,71.9
+GENIE-MSK-000496,MSK,Male,1952,Other/Unknown,Current,66.9
+GENIE-VICC-000156,VICC,Female,1939,Non-Hispanic White,Never,82.7
+GENIE-MSK-000497,MSK,Female,1970,Non-Hispanic White,Former,49.4
+GENIE-UHN-000115,UHN,Male,1946,Non-Hispanic White,Former,71.0
+GENIE-MSK-000498,MSK,Female,1964,Non-Hispanic White,Former,59.4
+GENIE-DFCI-000386,DFCI,Female,1951,Non-Hispanic Black,Former,67.1
+GENIE-DFCI-000387,DFCI,Male,1955,Non-Hispanic White,Never,60.1
+GENIE-DFCI-000388,DFCI,Female,1945,Other/Unknown,Never,73.9
+GENIE-MSK-000499,MSK,Male,1941,Non-Hispanic White,Former,75.7
+GENIE-VICC-000157,VICC,Female,1958,Non-Hispanic White,Current,62.0
+GENIE-DFCI-000389,DFCI,Male,1940,Other/Unknown,Former,83.0
+GENIE-VICC-000158,VICC,Female,1933,Asian,Former,88.9
+GENIE-MSK-000500,MSK,Male,1932,Other/Unknown,Never,88.9
+GENIE-DFCI-000390,DFCI,Male,1957,Non-Hispanic White,Never,66.0
+GENIE-DFCI-000391,DFCI,Male,1958,Hispanic,Former,64.7
+GENIE-MSK-000501,MSK,Female,1958,Non-Hispanic White,Former,65.0
+GENIE-DFCI-000392,DFCI,Female,1942,Non-Hispanic White,Current,78.3
+GENIE-DFCI-000393,DFCI,Male,1970,Non-Hispanic White,Former,49.6
+GENIE-MSK-000502,MSK,Male,1944,Non-Hispanic White,Current,78.7
+GENIE-MSK-000503,MSK,Female,1957,Non-Hispanic White,Never,57.6
+GENIE-DFCI-000394,DFCI,Male,1973,Non-Hispanic White,Former,49.5
+GENIE-VICC-000159,VICC,Female,1955,Non-Hispanic White,Former,61.4
+GENIE-MSK-000504,MSK,Female,1963,Non-Hispanic White,Never,58.1
+GENIE-MSK-000505,MSK,Female,1951,Asian,Former,64.7
+GENIE-VICC-000160,VICC,Male,1946,Non-Hispanic White,Former,75.3
+GENIE-MSK-000506,MSK,Male,1966,Non-Hispanic White,Never,52.4
+GENIE-DFCI-000395,DFCI,Male,1941,Non-Hispanic White,Former,81.6
+GENIE-UHN-000116,UHN,Female,1948,Non-Hispanic White,Former,75.0
+GENIE-MSK-000507,MSK,Male,1965,Non-Hispanic White,Former,57.9
+GENIE-MSK-000508,MSK,Female,1934,Non-Hispanic White,Former,82.2
+GENIE-DFCI-000396,DFCI,Female,1951,Asian,Former,71.5
+GENIE-DFCI-000397,DFCI,Male,1929,Non-Hispanic Black,Former,92.0
+GENIE-DFCI-000398,DFCI,Female,1958,Non-Hispanic White,Never,59.5
+GENIE-MSK-000509,MSK,Female,1967,Non-Hispanic White,Former,55.5
+GENIE-DFCI-000399,DFCI,Female,1960,Non-Hispanic White,Never,55.4
+GENIE-MSK-000510,MSK,Male,1938,Non-Hispanic White,Former,79.6
+GENIE-DFCI-000400,DFCI,Male,1950,Non-Hispanic White,Never,70.9
+GENIE-MSK-000511,MSK,Female,1938,Non-Hispanic White,Former,78.8
+GENIE-MSK-000512,MSK,Female,1945,Asian,Former,76.0
+GENIE-VICC-000161,VICC,Female,1942,Other/Unknown,Never,77.4
+GENIE-DFCI-000401,DFCI,Female,1961,Non-Hispanic White,Former,58.7
+GENIE-MSK-000513,MSK,Male,1955,Non-Hispanic White,Former,66.8
+GENIE-MSK-000514,MSK,Male,1956,Hispanic,Former,67.3
+GENIE-MSK-000515,MSK,Male,1938,Non-Hispanic White,Never,79.6
+GENIE-DFCI-000402,DFCI,Female,1953,Non-Hispanic White,Never,65.9
+GENIE-VICC-000162,VICC,Female,1945,Hispanic,Former,74.9
+GENIE-VICC-000163,VICC,Female,1946,Non-Hispanic White,Former,76.3
+GENIE-DFCI-000403,DFCI,Female,1956,Asian,Never,67.4
+GENIE-VICC-000164,VICC,Female,1955,Non-Hispanic White,Never,64.5
+GENIE-DFCI-000404,DFCI,Male,1984,Hispanic,Former,39.0
+GENIE-DFCI-000405,DFCI,Female,1949,Other/Unknown,Never,69.6
+GENIE-MSK-000516,MSK,Female,1975,Non-Hispanic White,Former,44.7
+GENIE-VICC-000165,VICC,Male,1947,Non-Hispanic White,Never,70.2
+GENIE-MSK-000517,MSK,Male,1940,Non-Hispanic White,Former,81.2
+GENIE-MSK-000518,MSK,Male,1941,Non-Hispanic Black,Former,73.8
+GENIE-MSK-000519,MSK,Male,1951,Non-Hispanic White,Former,66.6
+GENIE-MSK-000520,MSK,Female,1957,Non-Hispanic White,Never,59.4
+GENIE-DFCI-000406,DFCI,Male,1965,Non-Hispanic White,Former,52.5
+GENIE-MSK-000521,MSK,Male,1950,Non-Hispanic Black,Current,73.3
+GENIE-MSK-000522,MSK,Female,1952,Non-Hispanic White,Never,65.3
+GENIE-UHN-000117,UHN,Male,1955,Hispanic,Former,61.0
+GENIE-MSK-000523,MSK,Female,1945,Non-Hispanic White,Never,77.6
+GENIE-VICC-000166,VICC,Male,1965,Non-Hispanic White,Former,57.7
+GENIE-UHN-000118,UHN,Male,1957,Other/Unknown,Current,65.5
+GENIE-DFCI-000407,DFCI,Female,1931,Non-Hispanic White,Former,87.3
+GENIE-DFCI-000408,DFCI,Female,1969,Asian,Former,53.8
+GENIE-VICC-000167,VICC,Female,1957,Non-Hispanic White,Former,59.3
+GENIE-MSK-000524,MSK,Female,1943,Hispanic,Former,72.6
+GENIE-DFCI-000409,DFCI,Female,1953,Asian,Former,69.8
+GENIE-MSK-000525,MSK,Male,1947,Other/Unknown,Former,75.7
+GENIE-MSK-000526,MSK,Female,1944,Non-Hispanic White,Never,75.7
+GENIE-DFCI-000410,DFCI,Female,1985,Non-Hispanic White,Never,35.1
+GENIE-UHN-000119,UHN,Female,1950,Non-Hispanic White,Former,67.4
+GENIE-UHN-000120,UHN,Female,1951,Asian,Former,71.9
+GENIE-MSK-000527,MSK,Female,1957,Non-Hispanic White,Current,66.2
+GENIE-DFCI-000411,DFCI,Male,1940,Non-Hispanic White,Former,77.4
+GENIE-MSK-000528,MSK,Female,1952,Asian,Current,65.4
+GENIE-DFCI-000412,DFCI,Male,1959,Non-Hispanic Black,Former,62.7
+GENIE-DFCI-000413,DFCI,Female,1934,Non-Hispanic White,Current,88.9
+GENIE-VICC-000168,VICC,Female,1964,Non-Hispanic White,Former,57.1
+GENIE-MSK-000529,MSK,Male,1958,Non-Hispanic White,Former,64.4
+GENIE-DFCI-000414,DFCI,Female,1953,Non-Hispanic White,Never,66.6
+GENIE-DFCI-000415,DFCI,Male,1965,Non-Hispanic White,Never,55.1
+GENIE-UHN-000121,UHN,Female,1975,Non-Hispanic White,Former,47.0
+GENIE-DFCI-000416,DFCI,Male,1955,Non-Hispanic Black,Current,60.6
+GENIE-MSK-000530,MSK,Female,1948,Asian,Never,75.0
+GENIE-DFCI-000417,DFCI,Male,1978,Non-Hispanic White,Current,45.3
+GENIE-VICC-000169,VICC,Male,1949,Non-Hispanic White,Former,71.3
+GENIE-DFCI-000418,DFCI,Male,1932,Non-Hispanic White,Current,90.6
+GENIE-MSK-000531,MSK,Female,1938,Non-Hispanic White,Never,83.7
+GENIE-VICC-000170,VICC,Female,1959,Non-Hispanic White,Former,56.8
+GENIE-MSK-000532,MSK,Male,1951,Non-Hispanic White,Former,66.7
+GENIE-VICC-000171,VICC,Female,1961,Non-Hispanic White,Never,57.2
+GENIE-UHN-000122,UHN,Female,1944,Non-Hispanic Black,Never,74.9
+GENIE-UHN-000123,UHN,Female,1956,Non-Hispanic White,Never,63.7
+GENIE-UHN-000124,UHN,Female,1948,Non-Hispanic White,Never,69.7
+GENIE-MSK-000533,MSK,Male,1962,Asian,Former,52.2
+GENIE-DFCI-000419,DFCI,Female,1934,Non-Hispanic White,Never,88.4
+GENIE-DFCI-000420,DFCI,Male,1963,Non-Hispanic White,Current,53.7
+GENIE-DFCI-000421,DFCI,Male,1933,Non-Hispanic White,Former,82.9
+GENIE-DFCI-000422,DFCI,Female,1938,Other/Unknown,Former,85.3
+GENIE-MSK-000534,MSK,Female,1948,Non-Hispanic White,Former,74.1
+GENIE-UHN-000125,UHN,Female,1967,Non-Hispanic White,Current,48.4
+GENIE-MSK-000535,MSK,Female,1949,Non-Hispanic White,Former,65.5
+GENIE-MSK-000536,MSK,Male,1942,Asian,Current,76.2
+GENIE-DFCI-000423,DFCI,Female,1948,Asian,Former,74.5
+GENIE-DFCI-000424,DFCI,Female,1935,Hispanic,Never,79.2
+GENIE-MSK-000537,MSK,Female,1948,Non-Hispanic White,Former,68.0
+GENIE-MSK-000538,MSK,Male,1937,Non-Hispanic White,Former,85.7
+GENIE-VICC-000172,VICC,Female,1945,Non-Hispanic White,Never,70.5
+GENIE-MSK-000539,MSK,Female,1943,Non-Hispanic White,Former,78.5
+GENIE-VICC-000173,VICC,Female,1923,Non-Hispanic White,Never,98.2
+GENIE-MSK-000540,MSK,Male,1954,Asian,Former,61.1
+GENIE-DFCI-000425,DFCI,Female,1949,Non-Hispanic White,Former,67.7
+GENIE-DFCI-000426,DFCI,Male,1963,Non-Hispanic White,Former,59.0
+GENIE-VICC-000174,VICC,Female,1956,Non-Hispanic White,Former,60.5
+GENIE-DFCI-000427,DFCI,Female,1929,Non-Hispanic White,Former,90.8
+GENIE-MSK-000541,MSK,Female,1952,Non-Hispanic White,Current,71.0
+GENIE-MSK-000542,MSK,Male,1943,Non-Hispanic White,Current,72.9
+GENIE-MSK-000543,MSK,Female,1941,Non-Hispanic Black,Current,81.9
+GENIE-MSK-000544,MSK,Female,1970,Non-Hispanic White,Never,46.6
+GENIE-MSK-000545,MSK,Male,1950,Non-Hispanic White,Never,67.8
+GENIE-DFCI-000428,DFCI,Female,1970,Non-Hispanic Black,Never,52.4
+GENIE-MSK-000546,MSK,Male,1962,Non-Hispanic Black,Former,61.4
+GENIE-VICC-000175,VICC,Male,1940,Non-Hispanic White,Former,77.5
+GENIE-VICC-000176,VICC,Male,1952,Non-Hispanic White,Never,71.4
+GENIE-DFCI-000429,DFCI,Female,1937,Non-Hispanic White,Former,85.2
+GENIE-MSK-000547,MSK,Female,1930,Non-Hispanic White,Never,87.9
+GENIE-MSK-000548,MSK,Male,1951,Non-Hispanic White,Never,71.8
+GENIE-VICC-000177,VICC,Male,1935,Non-Hispanic White,Never,79.8
+GENIE-MSK-000549,MSK,Male,1952,Non-Hispanic White,Former,68.5
+GENIE-DFCI-000430,DFCI,Female,1936,Other/Unknown,Former,79.8
+GENIE-MSK-000550,MSK,Female,1961,Non-Hispanic White,Former,58.7
+GENIE-VICC-000178,VICC,Male,1959,Other/Unknown,Never,64.3
+GENIE-MSK-000551,MSK,Male,1969,Non-Hispanic White,Current,53.1
+GENIE-DFCI-000431,DFCI,Female,1956,Non-Hispanic White,Current,67.0
+GENIE-MSK-000552,MSK,Female,1962,Non-Hispanic White,Former,58.7
+GENIE-VICC-000179,VICC,Male,1951,Asian,Never,67.5
+GENIE-MSK-000553,MSK,Male,1942,Non-Hispanic White,Never,77.2
+GENIE-MSK-000554,MSK,Male,1930,Non-Hispanic White,Former,89.7
+GENIE-DFCI-000432,DFCI,Female,1982,Non-Hispanic White,Former,40.3
+GENIE-VICC-000180,VICC,Female,1957,Non-Hispanic White,Current,65.7
+GENIE-MSK-000555,MSK,Female,1952,Non-Hispanic White,Never,67.0
+GENIE-DFCI-000433,DFCI,Male,1962,Non-Hispanic White,Never,55.3
+GENIE-MSK-000556,MSK,Female,1943,Non-Hispanic White,Never,79.0
+GENIE-VICC-000181,VICC,Male,1958,Asian,Former,64.8
+GENIE-DFCI-000434,DFCI,Female,1953,Non-Hispanic White,Never,63.6
+GENIE-MSK-000557,MSK,Female,1970,Non-Hispanic White,Former,52.7
+GENIE-MSK-000558,MSK,Female,1938,Asian,Former,81.4
+GENIE-DFCI-000435,DFCI,Female,1948,Non-Hispanic White,Former,71.9
+GENIE-DFCI-000436,DFCI,Male,1948,Non-Hispanic White,Current,67.0
+GENIE-MSK-000559,MSK,Female,1957,Non-Hispanic Black,Former,61.4
+GENIE-MSK-000560,MSK,Female,1957,Non-Hispanic White,Former,66.2
+GENIE-DFCI-000437,DFCI,Female,1952,Non-Hispanic White,Never,64.2
+GENIE-DFCI-000438,DFCI,Female,1951,Non-Hispanic White,Former,72.3
+GENIE-UHN-000126,UHN,Male,1960,Non-Hispanic White,Former,58.9
+GENIE-UHN-000127,UHN,Male,1950,Non-Hispanic White,Current,72.6
+GENIE-VICC-000182,VICC,Male,1943,Hispanic,Never,80.5
+GENIE-MSK-000561,MSK,Female,1954,Non-Hispanic White,Former,65.2
+GENIE-VICC-000183,VICC,Female,1956,Non-Hispanic White,Former,67.0
+GENIE-DFCI-000439,DFCI,Male,1961,Hispanic,Current,62.2
+GENIE-VICC-000184,VICC,Male,1952,Non-Hispanic White,Former,65.1
+GENIE-DFCI-000440,DFCI,Female,1953,Non-Hispanic Black,Former,64.3
+GENIE-VICC-000185,VICC,Female,1941,Non-Hispanic White,Former,82.1
+GENIE-DFCI-000441,DFCI,Female,1938,Non-Hispanic White,Never,78.7
+GENIE-MSK-000562,MSK,Female,1939,Asian,Current,80.1
+GENIE-MSK-000563,MSK,Male,1978,Non-Hispanic White,Former,44.4
+GENIE-MSK-000564,MSK,Male,1948,Asian,Former,70.4
+GENIE-MSK-000565,MSK,Female,1955,Non-Hispanic White,Never,67.9
+GENIE-MSK-000566,MSK,Female,1935,Non-Hispanic White,Former,88.3
+GENIE-DFCI-000442,DFCI,Female,1944,Non-Hispanic White,Never,77.8
+GENIE-DFCI-000443,DFCI,Male,1948,Non-Hispanic White,Former,74.5
+GENIE-DFCI-000444,DFCI,Female,1940,Non-Hispanic White,Former,82.5
+GENIE-MSK-000567,MSK,Male,1952,Non-Hispanic White,Former,70.1
+GENIE-MSK-000568,MSK,Female,1957,Non-Hispanic White,Former,65.5
+GENIE-MSK-000569,MSK,Female,1966,Non-Hispanic White,Former,54.1
+GENIE-VICC-000186,VICC,Female,1943,Non-Hispanic White,Never,79.8
+GENIE-DFCI-000445,DFCI,Female,1953,Asian,Former,70.1
+GENIE-MSK-000570,MSK,Male,1927,Non-Hispanic White,Former,87.9
+GENIE-DFCI-000446,DFCI,Male,1952,Non-Hispanic Black,Former,63.2
+GENIE-MSK-000571,MSK,Female,1963,Non-Hispanic White,Former,53.9
+GENIE-MSK-000572,MSK,Female,1954,Non-Hispanic White,Never,65.9
+GENIE-MSK-000573,MSK,Female,1959,Non-Hispanic White,Former,63.7
+GENIE-VICC-000187,VICC,Male,1952,Non-Hispanic White,Former,71.1
+GENIE-DFCI-000447,DFCI,Female,1952,Other/Unknown,Never,71.3
+GENIE-DFCI-000448,DFCI,Male,1963,Non-Hispanic White,Current,60.3
+GENIE-MSK-000574,MSK,Male,1964,Non-Hispanic White,Never,56.0
+GENIE-MSK-000575,MSK,Male,1941,Non-Hispanic White,Never,75.4
+GENIE-MSK-000576,MSK,Male,1940,Non-Hispanic White,Current,79.5
+GENIE-VICC-000188,VICC,Male,1953,Non-Hispanic Black,Former,65.2
+GENIE-MSK-000577,MSK,Male,1943,Asian,Current,73.2
+GENIE-DFCI-000449,DFCI,Female,1946,Non-Hispanic Black,Never,75.0
+GENIE-DFCI-000450,DFCI,Female,1966,Asian,Former,52.9
+GENIE-DFCI-000451,DFCI,Female,1949,Non-Hispanic White,Never,70.7
+GENIE-VICC-000189,VICC,Female,1966,Non-Hispanic Black,Never,53.6
+GENIE-VICC-000190,VICC,Female,1958,Asian,Never,61.3
+GENIE-MSK-000578,MSK,Male,1940,Non-Hispanic White,Never,80.4
+GENIE-VICC-000191,VICC,Female,1958,Non-Hispanic White,Former,60.8
+GENIE-MSK-000579,MSK,Male,1959,Non-Hispanic White,Current,63.6
+GENIE-MSK-000580,MSK,Male,1966,Non-Hispanic White,Never,57.3
+GENIE-DFCI-000452,DFCI,Female,1951,Non-Hispanic White,Current,68.1
+GENIE-UHN-000128,UHN,Female,1968,Asian,Never,47.8
+GENIE-DFCI-000453,DFCI,Female,1971,Non-Hispanic White,Current,52.0
+GENIE-DFCI-000454,DFCI,Male,1968,Non-Hispanic White,Never,51.5
+GENIE-DFCI-000455,DFCI,Male,1961,Non-Hispanic White,Current,56.1
+GENIE-MSK-000581,MSK,Female,1953,Non-Hispanic White,Former,67.1
+GENIE-UHN-000129,UHN,Male,1947,Non-Hispanic White,Former,74.5
+GENIE-MSK-000582,MSK,Female,1951,Non-Hispanic White,Former,63.7
+GENIE-DFCI-000456,DFCI,Male,1931,Non-Hispanic White,Former,86.6
+GENIE-DFCI-000457,DFCI,Female,1944,Non-Hispanic White,Current,79.4
+GENIE-DFCI-000458,DFCI,Female,1960,Non-Hispanic Black,Former,59.5
+GENIE-MSK-000583,MSK,Male,1958,Non-Hispanic White,Former,63.5
+GENIE-MSK-000584,MSK,Female,1942,Non-Hispanic White,Former,80.7
+GENIE-DFCI-000459,DFCI,Female,1938,Non-Hispanic Black,Former,79.3
+GENIE-MSK-000585,MSK,Female,1941,Non-Hispanic White,Former,74.4
+GENIE-MSK-000586,MSK,Male,1961,Non-Hispanic White,Former,59.8
+GENIE-DFCI-000460,DFCI,Male,1943,Non-Hispanic White,Former,75.2
+GENIE-MSK-000587,MSK,Female,1935,Non-Hispanic White,Never,81.4
+GENIE-MSK-000588,MSK,Male,1968,Asian,Never,54.9
+GENIE-DFCI-000461,DFCI,Female,1962,Non-Hispanic White,Former,60.7
+GENIE-DFCI-000462,DFCI,Female,1963,Non-Hispanic Black,Current,57.2
+GENIE-MSK-000589,MSK,Male,1948,Asian,Never,72.5
+GENIE-MSK-000590,MSK,Female,1949,Non-Hispanic White,Former,73.6
+GENIE-MSK-000591,MSK,Male,1959,Non-Hispanic Black,Former,61.0
+GENIE-MSK-000592,MSK,Female,1958,Non-Hispanic White,Never,60.7
+GENIE-MSK-000593,MSK,Female,1965,Non-Hispanic White,Current,58.2
+GENIE-VICC-000192,VICC,Female,1952,Non-Hispanic White,Former,71.1
+GENIE-DFCI-000463,DFCI,Female,1941,Non-Hispanic White,Never,73.4
+GENIE-UHN-000130,UHN,Female,1966,Non-Hispanic White,Former,57.1
+GENIE-DFCI-000464,DFCI,Female,1947,Non-Hispanic White,Former,72.3
+GENIE-DFCI-000465,DFCI,Female,1949,Non-Hispanic White,Current,73.6
+GENIE-DFCI-000466,DFCI,Female,1941,Non-Hispanic White,Former,82.3
+GENIE-VICC-000193,VICC,Female,1954,Asian,Never,67.1
+GENIE-VICC-000194,VICC,Female,1950,Asian,Former,66.6
+GENIE-VICC-000195,VICC,Male,1960,Other/Unknown,Never,61.3
+GENIE-MSK-000594,MSK,Male,1951,Non-Hispanic White,Never,68.6
+GENIE-DFCI-000467,DFCI,Female,1952,Hispanic,Former,71.0
+GENIE-DFCI-000468,DFCI,Male,1944,Non-Hispanic White,Former,76.2
+GENIE-MSK-000595,MSK,Female,1947,Asian,Never,76.3
+GENIE-MSK-000596,MSK,Female,1954,Hispanic,Never,69.4
+GENIE-MSK-000597,MSK,Male,1940,Non-Hispanic White,Former,77.2
+GENIE-DFCI-000469,DFCI,Female,1943,Non-Hispanic White,Current,78.2
+GENIE-DFCI-000470,DFCI,Female,1942,Non-Hispanic White,Never,78.9
+GENIE-DFCI-000471,DFCI,Female,1959,Non-Hispanic White,Former,63.5
+GENIE-DFCI-000472,DFCI,Female,1967,Non-Hispanic Black,Current,55.2
+GENIE-UHN-000131,UHN,Male,1956,Non-Hispanic White,Former,67.0
+GENIE-DFCI-000473,DFCI,Male,1958,Asian,Current,65.0
+GENIE-UHN-000132,UHN,Female,1944,Non-Hispanic White,Never,79.1
+GENIE-DFCI-000474,DFCI,Male,1968,Hispanic,Former,55.5
+GENIE-MSK-000598,MSK,Female,1938,Non-Hispanic Black,Never,77.9
+GENIE-MSK-000599,MSK,Female,1947,Non-Hispanic White,Current,67.8
+GENIE-MSK-000600,MSK,Male,1948,Non-Hispanic White,Former,71.6
+GENIE-DFCI-000475,DFCI,Male,1945,Asian,Former,76.1
+GENIE-MSK-000601,MSK,Male,1953,Non-Hispanic White,Never,68.1
+GENIE-MSK-000602,MSK,Female,1930,Non-Hispanic White,Current,90.7
+GENIE-MSK-000603,MSK,Male,1939,Non-Hispanic White,Former,84.4
+GENIE-MSK-000604,MSK,Male,1949,Other/Unknown,Current,73.6
+GENIE-MSK-000605,MSK,Male,1954,Non-Hispanic White,Former,67.5
+GENIE-DFCI-000476,DFCI,Female,1948,Non-Hispanic Black,Current,71.1
+GENIE-MSK-000606,MSK,Male,1937,Non-Hispanic White,Former,82.0
+GENIE-DFCI-000477,DFCI,Female,1962,Non-Hispanic White,Current,57.5
+GENIE-DFCI-000478,DFCI,Male,1939,Non-Hispanic White,Never,84.0
+GENIE-MSK-000607,MSK,Male,1941,Non-Hispanic White,Never,80.9
+GENIE-DFCI-000479,DFCI,Male,1939,Asian,Current,79.4
+GENIE-MSK-000608,MSK,Male,1956,Other/Unknown,Former,64.6
+GENIE-MSK-000609,MSK,Female,1949,Non-Hispanic Black,Former,73.5
+GENIE-MSK-000610,MSK,Female,1959,Non-Hispanic White,Former,59.4
+GENIE-MSK-000611,MSK,Female,1965,Non-Hispanic White,Current,56.2
+GENIE-UHN-000133,UHN,Female,1960,Non-Hispanic White,Current,60.8
+GENIE-DFCI-000480,DFCI,Male,1937,Non-Hispanic White,Former,86.2
+GENIE-VICC-000196,VICC,Male,1923,Hispanic,Former,98.9
+GENIE-DFCI-000481,DFCI,Female,1952,Other/Unknown,Former,63.2
+GENIE-MSK-000612,MSK,Female,1966,Non-Hispanic White,Never,57.4
+GENIE-MSK-000613,MSK,Male,1954,Non-Hispanic White,Former,68.8
+GENIE-MSK-000614,MSK,Female,1936,Non-Hispanic White,Never,82.3
+GENIE-VICC-000197,VICC,Male,1953,Non-Hispanic White,Never,70.4
+GENIE-UHN-000134,UHN,Male,1962,Non-Hispanic White,Former,58.1
+GENIE-MSK-000615,MSK,Female,1951,Non-Hispanic White,Former,71.1
+GENIE-VICC-000198,VICC,Male,1957,Non-Hispanic White,Former,65.5
+GENIE-DFCI-000482,DFCI,Female,1963,Other/Unknown,Never,59.8
+GENIE-MSK-000616,MSK,Female,1955,Asian,Former,68.0
+GENIE-DFCI-000483,DFCI,Female,1954,Non-Hispanic White,Current,65.6
+GENIE-VICC-000199,VICC,Female,1953,Non-Hispanic White,Never,61.8
+GENIE-MSK-000617,MSK,Male,1950,Asian,Current,70.5
+GENIE-DFCI-000484,DFCI,Female,1941,Non-Hispanic Black,Current,78.9
+GENIE-MSK-000618,MSK,Female,1941,Non-Hispanic White,Former,77.6
+GENIE-MSK-000619,MSK,Female,1945,Non-Hispanic White,Former,75.7
+GENIE-UHN-000135,UHN,Female,1936,Non-Hispanic Black,Current,78.7
+GENIE-MSK-000620,MSK,Female,1948,Non-Hispanic White,Former,69.6
+GENIE-DFCI-000485,DFCI,Male,1945,Non-Hispanic White,Never,76.3
+GENIE-VICC-000200,VICC,Female,1968,Non-Hispanic White,Former,54.6
+GENIE-DFCI-000486,DFCI,Female,1951,Asian,Former,71.8
+GENIE-MSK-000621,MSK,Female,1963,Non-Hispanic White,Never,60.4
+GENIE-VICC-000201,VICC,Female,1944,Hispanic,Never,78.6
+GENIE-DFCI-000487,DFCI,Female,1951,Non-Hispanic White,Former,72.1
+GENIE-MSK-000622,MSK,Female,1942,Non-Hispanic Black,Never,80.6
+GENIE-UHN-000136,UHN,Female,1937,Asian,Former,81.8
+GENIE-MSK-000623,MSK,Male,1959,Non-Hispanic White,Former,59.5
+GENIE-MSK-000624,MSK,Male,1934,Non-Hispanic White,Former,84.3
+GENIE-MSK-000625,MSK,Female,1952,Non-Hispanic White,Current,68.5
+GENIE-VICC-000202,VICC,Female,1941,Non-Hispanic White,Former,80.9
+GENIE-MSK-000626,MSK,Female,1947,Asian,Never,74.7
+GENIE-VICC-000203,VICC,Male,1950,Asian,Never,72.9
+GENIE-MSK-000627,MSK,Female,1945,Non-Hispanic White,Never,77.0
+GENIE-MSK-000628,MSK,Male,1951,Asian,Current,65.4
+GENIE-VICC-000204,VICC,Female,1945,Non-Hispanic Black,Never,77.8
+GENIE-DFCI-000488,DFCI,Male,1955,Non-Hispanic White,Never,63.8
+GENIE-DFCI-000489,DFCI,Male,1953,Non-Hispanic White,Current,62.4
+GENIE-MSK-000629,MSK,Female,1933,Non-Hispanic White,Former,86.0
+GENIE-MSK-000630,MSK,Female,1941,Non-Hispanic White,Never,82.0
+GENIE-VICC-000205,VICC,Female,1953,Other/Unknown,Never,62.5
+GENIE-VICC-000206,VICC,Male,1943,Asian,Former,74.0
+GENIE-VICC-000207,VICC,Male,1948,Non-Hispanic White,Former,74.8
+GENIE-MSK-000631,MSK,Female,1931,Non-Hispanic White,Former,89.2
+GENIE-MSK-000632,MSK,Female,1954,Non-Hispanic White,Current,64.7
+GENIE-MSK-000633,MSK,Female,1957,Non-Hispanic White,Current,59.3
+GENIE-DFCI-000490,DFCI,Male,1957,Non-Hispanic White,Former,63.2
+GENIE-MSK-000634,MSK,Female,1977,Non-Hispanic White,Former,44.5
+GENIE-VICC-000208,VICC,Female,1972,Non-Hispanic White,Never,51.0
+GENIE-MSK-000635,MSK,Male,1968,Non-Hispanic White,Never,48.2
+GENIE-MSK-000636,MSK,Female,1951,Non-Hispanic White,Former,70.3
+GENIE-MSK-000637,MSK,Male,1956,Hispanic,Former,66.5
+GENIE-DFCI-000491,DFCI,Male,1950,Non-Hispanic Black,Never,72.6
+GENIE-MSK-000638,MSK,Female,1958,Non-Hispanic Black,Former,62.6
+GENIE-VICC-000209,VICC,Male,1940,Non-Hispanic White,Current,81.7
+GENIE-MSK-000639,MSK,Male,1956,Non-Hispanic White,Current,66.9
+GENIE-MSK-000640,MSK,Male,1953,Non-Hispanic White,Former,66.9
+GENIE-MSK-000641,MSK,Female,1942,Asian,Former,76.2
+GENIE-MSK-000642,MSK,Male,1926,Asian,Never,91.6
+GENIE-UHN-000137,UHN,Male,1955,Non-Hispanic White,Never,63.6
+GENIE-VICC-000210,VICC,Male,1935,Other/Unknown,Former,87.8
+GENIE-UHN-000138,UHN,Male,1945,Non-Hispanic White,Never,73.3
+GENIE-VICC-000211,VICC,Female,1963,Non-Hispanic Black,Current,60.1
+GENIE-DFCI-000492,DFCI,Male,1961,Non-Hispanic White,Current,57.8
+GENIE-DFCI-000493,DFCI,Female,1966,Non-Hispanic White,Former,52.3
+GENIE-VICC-000212,VICC,Female,1967,Non-Hispanic White,Former,49.6
+GENIE-MSK-000643,MSK,Female,1954,Non-Hispanic White,Former,68.8
+GENIE-MSK-000644,MSK,Male,1956,Asian,Former,66.9
+GENIE-DFCI-000494,DFCI,Male,1963,Hispanic,Current,54.3
+GENIE-MSK-000645,MSK,Male,1952,Asian,Never,70.8
+GENIE-DFCI-000495,DFCI,Male,1965,Non-Hispanic White,Current,56.6
+GENIE-VICC-000213,VICC,Male,1954,Non-Hispanic White,Former,66.3
+GENIE-DFCI-000496,DFCI,Male,1947,Hispanic,Never,74.5
+GENIE-MSK-000646,MSK,Male,1923,Non-Hispanic White,Never,91.2
+GENIE-MSK-000647,MSK,Male,1953,Non-Hispanic White,Former,66.8
+GENIE-DFCI-000497,DFCI,Female,1963,Asian,Never,59.8
+GENIE-MSK-000648,MSK,Male,1960,Non-Hispanic White,Former,55.4
+GENIE-MSK-000649,MSK,Male,1948,Non-Hispanic Black,Current,69.5
+GENIE-DFCI-000498,DFCI,Female,1941,Non-Hispanic White,Former,81.9
+GENIE-DFCI-000499,DFCI,Male,1952,Non-Hispanic White,Former,70.9
+GENIE-DFCI-000500,DFCI,Male,1935,Non-Hispanic White,Former,86.4
